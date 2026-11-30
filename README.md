@@ -5,7 +5,7 @@
 
 ---
 
-## Карта разделённых файлов репозитория (читать строго все 6 модулей + протокол оценки)
+## Карта разделённых файлов репозитория (читать строго все 7 модулей)
 
 | № | Файл модуля | Прямая Raw-ссылка для ИИ-чтения без HTML-обёртки | Контрольный ключ чтения (`Canary ID`) |
 | :-: | :--- | :--- | :---: |
@@ -15,6 +15,7 @@
 | **04** | [`04_INPUT_EPISTEMOLOGY_AND_RAW_FIREWALL.md`](./04_INPUT_EPISTEMOLOGY_AND_RAW_FIREWALL.md) | `https://raw.githubusercontent.com/prokhorovtimofei-dotcom/cd-architecture-colloquium-audit/main/04_INPUT_EPISTEMOLOGY_AND_RAW_FIREWALL.md` | `CANARY-CD-04-WEIGHT-ZERO-RAW` |
 | **05** | [`05_DEVELOPER_WORKBENCH_VS_OBSIDIAN_ECOSYSTEM.md`](./05_DEVELOPER_WORKBENCH_VS_OBSIDIAN_ECOSYSTEM.md) | `https://raw.githubusercontent.com/prokhorovtimofei-dotcom/cd-architecture-colloquium-audit/main/05_DEVELOPER_WORKBENCH_VS_OBSIDIAN_ECOSYSTEM.md` | `CANARY-CD-05-H-WORKBENCH` |
 | **06** | [`06_EXTERNAL_AI_STRICT_AUDIT_PROTOCOL.md`](./06_EXTERNAL_AI_STRICT_AUDIT_PROTOCOL.md) | `https://raw.githubusercontent.com/prokhorovtimofei-dotcom/cd-architecture-colloquium-audit/main/06_EXTERNAL_AI_STRICT_AUDIT_PROTOCOL.md` | `CANARY-CD-06-RUBRIC-100` |
+| **07** | [`07_SCIENTIFIC_MONOGRAPH_FILETREE_SOURCES_AND_COGNITIVE_STYLE.md`](./07_SCIENTIFIC_MONOGRAPH_FILETREE_SOURCES_AND_COGNITIVE_STYLE.md) | `https://raw.githubusercontent.com/prokhorovtimofei-dotcom/cd-architecture-colloquium-audit/main/07_SCIENTIFIC_MONOGRAPH_FILETREE_SOURCES_AND_COGNITIVE_STYLE.md` | `CANARY-CD-07-MONOGRAPH-23SRC` |
 
 ---
 

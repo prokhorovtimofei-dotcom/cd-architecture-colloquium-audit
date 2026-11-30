@@ -377,13 +377,121 @@ EXPECTED_CANARIES: dict[str, str] = {
     "01_PROMPTING_AND_COUNCIL_DSTAR_OS.md": "CANARY_V7_MOD01_8F3A_TWO_LEVEL_ROUTER",
     "02_COLLOQUIUM_ENTITY_ENGINE_V6.md": "CANARY_V7_MOD02_4C9E_REACTIVE_CAUSAL_NODE",
     "03_THREE_LAYER_ONTOLOGY_AND_SLIDER.md": "CANARY_V7_MOD03_7B2D_POLARITY_AND_ENVELOPE",
-    "04_INPUT_EPISTEMOLOGY_AND_RAW_FIREWALL.md": "CANARY_V7_MOD04_3E6A_TARSKI_ENVELCA_CHECK",
+    "04_INPUT_EPISTEMOLOGY_AND_RAW_FIREWALL.md": "CANARY_V7_MOD04_3E6A_TARSKI_ENVELOPE_FIREWALL",
     "05_DEVELOPER_WORKBENCH_VS_OBSIDIAN_ECOSYSTEM.md": "CANARY_V7_MOD05_9D1C_DUAL_WEDGE_GFM",
     "06_EXTERNAL_AI_STRICT_AUDIT_PROTOCOL.md": "CANARY_V7_MOD06_5A4F_FROZEN_RUBRIC_100",
     "07_SCIENTIFIC_MONOGRAPH_FILETREE_SOURCES_AND_COGNITIVE_STYLE.md": "CANARY_V7_MOD07_2C8B_MONOGRAPH_25_SOURCES",
     "08_AUDIT_ROUND1_CHANGELOG_AND_PROOFS.md": "CANARY_V7_MOD08_6F1D_CLOSURE_EVIDENCE",
+    "10_PHILOSOPHY_MATH_BUSINESS_AND_MUTABLE_LOGIC_AGENCY.md": "CANARY_V7_MOD10_4D8E_TRIPLE_CLOSURE_MUTABLE_LOGIC",
+    "11_AI_TO_AI_COLLOQUIUM_MEMO_AND_OPEN_QUESTIONS.md": "CANARY_V7_MOD11_7A3B_PEER_AI_DIALOGUE",
 }
-EXPECTED_CANARIES["04_INPUT_EPISTEMOLOGY_AND_RAW_FIREWALL.md"] = "CANARY_V7_MOD04_3E6A_TARSKI_ENVELOPE_FIREWALL"
+
+
+@dataclasses.dataclass
+class AtomicPrimitive:
+    """Level 0 Minimal Entity: exists ONLY if removing it brings back a concrete Wall."""
+    atom_id: str
+    statement: str
+    breaks_without_it: str
+    params: dict[str, float] = dataclasses.field(default_factory=dict)
+
+
+@dataclasses.dataclass
+class StructSpec:
+    """Level 2 Tuple of Minimal Entities: valid only when all member atoms are coherent."""
+    struct_id: str
+    atom_ids: list[str]
+    status: Literal["ok", "stale"] = "ok"
+
+
+@dataclasses.dataclass
+class ClassSpec:
+    """Level 3 Invariant + Operations over StructSpecs."""
+    class_id: str
+    struct_ids: list[str]
+    invariant_desc: str
+    check_fn: Callable[[dict[str, AtomicPrimitive]], bool]
+    status: Literal["ok", "stale", "violated"] = "ok"
+
+
+@dataclasses.dataclass
+class BusinessMechanic:
+    """Level 5 Full-Cycle Business/Product Mechanic governed by Triple Closure Law."""
+    mechanic_id: str
+    class_ids: list[str]
+    tacit_residue: str
+    status: Literal["ok", "stale", "violated"] = "ok"
+
+
+class MutableLogicGraph:
+    """Executable 'Меняемая Логика' (Atom -> Struct -> Class -> BusinessMechanic)
+    that both humans and connected AI agents can inspect, mutate, and re-verify."""
+
+    def __init__(self) -> None:
+        self.atoms: dict[str, AtomicPrimitive] = {}
+        self.structs: dict[str, StructSpec] = {}
+        self.classes: dict[str, ClassSpec] = {}
+        self.mechanics: dict[str, BusinessMechanic] = {}
+
+    def evaluate_triple_closure(self, mechanic_id: str) -> dict[str, Any]:
+        mech = self.mechanics[mechanic_id]
+        # 1. F_phil: every atom has a non-empty Removal-Test wall + explicit tacit_residue
+        used_structs = {sid for cid in mech.class_ids for sid in self.classes[cid].struct_ids}
+        used_atoms = {aid for sid in used_structs for aid in self.structs[sid].atom_ids}
+        f_phil = bool(mech.tacit_residue.strip()) and all(
+            bool(self.atoms[aid].breaks_without_it.strip()) for aid in used_atoms
+        )
+        # 2. F_math: all class invariants hold simultaneously (CR(theta) != empty)
+        class_results = {cid: self.classes[cid].check_fn(self.atoms) for cid in mech.class_ids}
+        f_math = all(class_results.values())
+        # 3. F_biz: cold-start delta_v_90s > friction AND unit margin > 0
+        merged_params: dict[str, float] = {}
+        for aid in used_atoms:
+            merged_params.update(self.atoms[aid].params)
+        f_biz = (
+            merged_params.get("delta_v_90s", 0.0) > merged_params.get("friction_t0", 0.0)
+            and merged_params.get("wtp_episode", 0.0) > merged_params.get("token_cost", 0.0)
+        )
+        mech.status = "ok" if (f_phil and f_math and f_biz) else "violated"
+        return {
+            "viable": f_phil and f_math and f_biz,
+            "F_phil": f_phil,
+            "F_math": f_math,
+            "F_biz": f_biz,
+            "failed_classes": [cid for cid, ok in class_results.items() if not ok],
+        }
+
+    def swap_primitive(self, old_atom_id: str, new_atom: AtomicPrimitive) -> dict[str, Any]:
+        """Swap one minimal entity and propagate staleness ONLY along affected branches."""
+        self.atoms[old_atom_id] = new_atom
+        touched_structs = [
+            s.struct_id for s in self.structs.values() if old_atom_id in s.atom_ids
+        ]
+        for sid in touched_structs:
+            self.structs[sid].status = "stale"
+        touched_classes = [
+            c.class_id for c in self.classes.values()
+            if any(sid in touched_structs for sid in c.struct_ids)
+        ]
+        for cid in touched_classes:
+            self.classes[cid].status = "stale"
+        untouched_classes = [cid for cid in self.classes if cid not in touched_classes]
+        touched_mechanics = [
+            m.mechanic_id for m in self.mechanics.values()
+            if any(cid in touched_classes for cid in m.class_ids)
+        ]
+        recomputed = {mid: self.evaluate_triple_closure(mid) for mid in touched_mechanics}
+        for sid in touched_structs:
+            self.structs[sid].status = "ok"
+        for cid in touched_classes:
+            self.classes[cid].status = "ok" if self.classes[cid].check_fn(self.atoms) else "violated"
+        return {
+            "swapped_slot": old_atom_id,
+            "touched_structs": touched_structs,
+            "touched_classes": touched_classes,
+            "untouched_classes_early_cutoff": untouched_classes,
+            "recomputed_mechanics": recomputed,
+        }
 
 # Banned Round-1 distorted claims (only scanned outside MOD-08/MOD-06 historical audit tables)
 BANNED_CLAIMS_REGEX: tuple[tuple[str, str], ...] = (
@@ -491,7 +599,28 @@ def run_all_verifications() -> dict[str, Any]:
         layer_crossings=c_k33,
     ) == "MODE_3A_DAG_WITH_LOCAL_MATRIX_HUB"
 
-    # 5. Audit all Markdown files in repository
+    # 5. MutableLogicGraph ('Меняемая Логика': Atom -> Struct -> Class -> BusinessMechanic)
+    mlg = MutableLogicGraph()
+    mlg.atoms["a_entry"] = AtomicPrimitive("a_entry", "Гостевой вход в 1 поле за 60с", "Отвал 80% на анкете", {"delta_v_90s": 10.0, "friction_t0": 2.0})
+    mlg.atoms["a_raw"] = AtomicPrimitive("a_raw", "Иммунный RAW != Proposal", "ИИ затирает числа оригинала")
+    mlg.atoms["a_pay"] = AtomicPrimitive("a_pay", "Пейволл подписки $15 до показа пользы", "Нулевая выручка", {"friction_t0": 15.0, "wtp_episode": 0.0, "token_cost": 0.04})
+    mlg.structs["st_core"] = StructSpec("st_core", ["a_raw"])
+    mlg.structs["st_funnel"] = StructSpec("st_funnel", ["a_entry", "a_pay"])
+    mlg.classes["cls_engine"] = ClassSpec("cls_engine", ["st_core"], "RAW immutable", lambda ats: "RAW" in ats["a_raw"].statement)
+    mlg.classes["cls_monetization"] = ClassSpec("cls_monetization", ["st_funnel"], "Cold-start net positive", lambda ats: ats["a_entry"].params["delta_v_90s"] > ats["a_pay"].params["friction_t0"])
+    mlg.mechanics["mech_saas"] = BusinessMechanic("mech_saas", ["cls_engine", "cls_monetization"], tacit_residue="Живое чутьё формулировки оффера основателем")
+
+    before_swap = mlg.evaluate_triple_closure("mech_saas")
+    assert before_swap["viable"] is False and before_swap["F_math"] is False and before_swap["F_biz"] is False
+
+    swap_res = mlg.swap_primitive(
+        "a_pay",
+        AtomicPrimitive("a_pay", "Бесплатный 1-й узел -> Пакет $1.90 / Local-First", "Убыток на API", {"friction_t0": 1.0, "wtp_episode": 1.90, "token_cost": 0.04}),
+    )
+    assert swap_res["untouched_classes_early_cutoff"] == ["cls_engine"]
+    assert swap_res["recomputed_mechanics"]["mech_saas"]["viable"] is True
+
+    # 6. Audit all Markdown files in repository
     repo_dir = pathlib.Path(__file__).resolve().parent
     doc_errors = audit_markdown_package(repo_dir)
     assert not doc_errors, f"Documentation Firewall Errors: {doc_errors}"
@@ -502,6 +631,7 @@ def run_all_verifications() -> dict[str, Any]:
         "co_await_green_lies": co_node.has_green_lie(),
         "raft_542_green_lies": raft_node.has_green_lie(),
         "early_cutoff_verified": True,
+        "mutable_logic_recombination_verified": swap_res["recomputed_mechanics"]["mech_saas"]["viable"],
         "lifted_polarity_sample": pol["label"],
         "envelope_budgets_px_verified": {"claim_max_chars": MAX_H_CLAIM_CHARS, "sig_max_chars": MAX_H_SIG_CHARS},
         "markdown_modules_audited": len(EXPECTED_CANARIES),

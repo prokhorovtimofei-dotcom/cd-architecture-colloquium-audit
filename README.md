@@ -1,16 +1,16 @@
-# Cognitive Decomposer & CausalNode v7.1 — Конструктор Причинной Логики, Триада «Философия × Математика × Бизнес» и Самопроверяемый Пакет
+# Cognitive Decomposer & CausalNode v7.2 — Конструктор Меняемой Логики и Настройки Мышления (Самопроверяемый Пакет по итогам Раундов 1–2)
 
-> **Версия пакета:** **`v7.1`** (реконструкция после Раунда 1 + фундаментальные модули `MOD-10` по триаде **Философия × Математика × Бизнес**, Армии из `8` агентов и алгебре **Меняемой Логики** `Атом -> struct -> Класс -> Модель -> Механика`, и `MOD-11` с прямым меморандумом и 8 вопросами для диалога ИИ ↔ ИИ).
-> **Исполняемое доказательство:** все математические инварианты `CausalNode v7.0`, каскадная пересборка `MutableLogicGraph` и автоматический линтер цитат `quote ∈ Verified_Registry` по всем 10 текстовым модулям исполняются скриптом [`09_EXECUTABLE_CAUSAL_NODE_V7_AND_FIREWALL_SUITE.py`](./09_EXECUTABLE_CAUSAL_NODE_V7_AND_FIREWALL_SUITE.py) (стандартная библиотека Python `3.10+`, `0` внешних зависимостей).
+> **Версия пакета:** **`v7.2`** (закрыты все `12/12` исполняемых контрпримеров Раунда 2 `attacks.py` / `attacks2.py` + `verify_patch.py`, снята ИИ-инфляция слова «Компилятор», проставлена прозрачная атрибуция `[МЫСЛЬ ТИМА]` vs `[ПРЕДЛОЖЕНИЕ ИИ-АССИСТЕНТА]`, возвращён Юридический шлюз `152-ФЗ РФ`, просчитан живой кейс **Time Planner `290 ₽` vs `99 ₽`**).
+> **Граница репозитория:** в этот открытый репозиторий входят 10 архитектурных модулей (`MOD-01..08, 10..11`) и полностью автономное исполняемое ядро [`09_EXECUTABLE_CAUSAL_NODE_V7_AND_FIREWALL_SUITE.py`](./09_EXECUTABLE_CAUSAL_NODE_V7_AND_FIREWALL_SUITE.py) (стандартная библиотека Python `3.10+`, `0` внешних зависимостей). Закрытый код UI/бэкенда локального стенда помечен в тексте тегом `[LOCAL_APP_SANDBOX]`.
 
 ---
 
-## Карта всех 11 модулей репозитория (`v7.1`)
+## Карта всех 11 модулей репозитория (`v7.2`)
 
-| № | Файл в корне `main` | Прямая Raw-ссылка для чтения без HTML-вёрстки | Нейтральный токен целостности (`Canary`) |
+| № | Файл в корне `main` | Прямая Raw-ссылка | Токен целостности (`Canary`) |
 | :-: | :--- | :--- | :---: |
 | **01** | [`01_PROMPTING_AND_COUNCIL_DSTAR_OS.md`](./01_PROMPTING_AND_COUNCIL_DSTAR_OS.md) | `https://raw.githubusercontent.com/prokhorovtimofei-dotcom/cd-architecture-colloquium-audit/main/01_PROMPTING_AND_COUNCIL_DSTAR_OS.md` | `CANARY_V7_MOD01_8F3A_TWO_LEVEL_ROUTER` |
-| **02** | [`02_COLLOQUIUM_ENTITY_ENGINE_V6.md`](./02_COLLOQUIUM_ENTITY_ENGINE_V6.md) *(`CausalNode v7.0`)* | `https://raw.githubusercontent.com/prokhorovtimofei-dotcom/cd-architecture-colloquium-audit/main/02_COLLOQUIUM_ENTITY_ENGINE_V6.md` | `CANARY_V7_MOD02_4C9E_REACTIVE_CAUSAL_NODE` |
+| **02** | [`02_COLLOQUIUM_ENTITY_ENGINE_V6.md`](./02_COLLOQUIUM_ENTITY_ENGINE_V6.md) *(`CausalNode v7.2`)* | `https://raw.githubusercontent.com/prokhorovtimofei-dotcom/cd-architecture-colloquium-audit/main/02_COLLOQUIUM_ENTITY_ENGINE_V6.md` | `CANARY_V7_MOD02_4C9E_REACTIVE_CAUSAL_NODE` |
 | **03** | [`03_THREE_LAYER_ONTOLOGY_AND_SLIDER.md`](./03_THREE_LAYER_ONTOLOGY_AND_SLIDER.md) | `https://raw.githubusercontent.com/prokhorovtimofei-dotcom/cd-architecture-colloquium-audit/main/03_THREE_LAYER_ONTOLOGY_AND_SLIDER.md` | `CANARY_V7_MOD03_7B2D_POLARITY_AND_ENVELOPE` |
 | **04** | [`04_INPUT_EPISTEMOLOGY_AND_RAW_FIREWALL.md`](./04_INPUT_EPISTEMOLOGY_AND_RAW_FIREWALL.md) | `https://raw.githubusercontent.com/prokhorovtimofei-dotcom/cd-architecture-colloquium-audit/main/04_INPUT_EPISTEMOLOGY_AND_RAW_FIREWALL.md` | `CANARY_V7_MOD04_3E6A_TARSKI_ENVELOPE_FIREWALL` |
 | **05** | [`05_DEVELOPER_WORKBENCH_VS_OBSIDIAN_ECOSYSTEM.md`](./05_DEVELOPER_WORKBENCH_VS_OBSIDIAN_ECOSYSTEM.md) | `https://raw.githubusercontent.com/prokhorovtimofei-dotcom/cd-architecture-colloquium-audit/main/05_DEVELOPER_WORKBENCH_VS_OBSIDIAN_ECOSYSTEM.md` | `CANARY_V7_MOD05_9D1C_DUAL_WEDGE_GFM` |
@@ -23,8 +23,8 @@
 
 ---
 
-## Быстрый запуск исполняемой проверки (0 внешних библиотек)
+## Быстрый запуск исполняемой проверки (`0` внешних библиотек)
 
 ```bash
-python 09_EXECUTABLE_CAUSAL_NODE_V7_AND_FIREWALL_SUITE.py
+PYTHONHASHSEED=0 python -I 09_EXECUTABLE_CAUSAL_NODE_V7_AND_FIREWALL_SUITE.py
 ```

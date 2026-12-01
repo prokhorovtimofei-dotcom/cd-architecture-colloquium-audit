@@ -61,11 +61,10 @@
 
 ---
 
-## 4. `[↳] Инструментальная проверка кода**
+## 4. `[↳] Инструментальная проверка кода (разделение публичного пакета и закрытого стенда UI)**
 
-- Автотест полярности и GFM: `node tests/gfm-export-and-polarity.mjs` $\to$ **`PASS`** (`×4 (3↑ · 1✕)`, `hasConflict === true`).
-- Полная сборка TypeScript и дизайн-контракта: `npm.cmd run build` $\to$ **`Design contract PASS` + `tsc -b PASS` + `vite build PASS` (`4.29s`)**.
-- Зеркальная проверка бюджетов `72 / 38` символов и полярности включена в [`09_EXECUTABLE_CAUSAL_NODE_V7_AND_FIREWALL_SUITE.py`](./09_EXECUTABLE_CAUSAL_NODE_V7_AND_FIREWALL_SUITE.py).
+- **Публично проверяемо в этом репозитории (`0` внешних зависимостей):** функции `summarize_lifted_polarity` (`×4 (3↑ · 1✕)`, `has_conflict === True`), `trim_h_facade` (`<= 72` и `<= 38` символов) и `render_three_layer_gfm_markdown` (`0%` HTML) прямо исполняются в [`09_EXECUTABLE_CAUSAL_NODE_V7_AND_FIREWALL_SUITE.py`](./09_EXECUTABLE_CAUSAL_NODE_V7_AND_FIREWALL_SUITE.py).
+- **`[LOCAL_APP_SANDBOX — закрытый фронтенд стенда CD 2.19, не публикуется в этом аудит-репозитории]`:** React/TS-компоненты `frontend/liftedPolarity.ts`, `Canvas.tsx` и `canvas-clarity.css` собраны локально (`npm.cmd run build -> Design contract PASS + tsc -b PASS + vite build PASS`).
 
 ---
 `Control Phrase MOD-03`: `CANARY_V7_MOD03_7B2D_POLARITY_AND_ENVELOPE`

@@ -58,13 +58,10 @@ $$w_{\text{eff}}(c, \theta_{\text{task}}) = \nu(\text{tier}(c)) \cdot \mathbb{I}
 
 ---
 
-## 4. `[↳] Закрытые дыры в реальном коде (`28/28 pytest PASS`) и Самоприменение к документации**
+## 4. `[↳] Публично проверяемое ядро и закрытый бэкенд стенда**
 
-1. **Закрыта дыра `backend/commands.py:52–79, 113–138, 286–292` (плюс `tree.py`, `ai.py`, `thinking.py`, `coordinator.py`, `memory.py`, `colloquium_decomposer.py`):**
-   - В `create_object` введён жёсткий замок `require(origin in _RAW_ORIGINS, 'Барьер RAW != Proposal: узел ИИ обязан ссылаться на существующий source_id')`. Попытка `MODEL` или `AI` создать фальшивый `source` без ссылки на реальный вход выбрасывает `DomainError` (проверено автотестом `test_tarski_envelope_vs_claim_and_raw_proposal_firewall`).
-   - В `op == 'object.create'` при наличии `workflow_job_id` выставляется `origin='AI'` и `acceptance='proposed'`, а связи из `proposal.apply` получают `origin='MODEL', acceptance='proposed'`.
-2. **Брандмауэр `quote ∈ Verified_Registry` применён к самим файлам этого репозитория (`MOD-01..08`):**
-   - В [`09_EXECUTABLE_CAUSAL_NODE_V7_AND_FIREWALL_SUITE.py`](./09_EXECUTABLE_CAUSAL_NODE_V7_AND_FIREWALL_SUITE.py) встроен автоматический линтер документации `audit_markdown_package()`, проверяющий отсутствие всех 5 искажённых склеек цитат Раунда 1!
+1. **Публично исполняемо в этом репозитории (`MOD-09`):** структуры `EventEnvelope`, `ClaimPayload`, `validate_quote_in_raw`, `godel_chain_weight` и автоматический линтер документации `audit_markdown_package()` находятся прямо в [`09_EXECUTABLE_CAUSAL_NODE_V7_AND_FIREWALL_SUITE.py`](./09_EXECUTABLE_CAUSAL_NODE_V7_AND_FIREWALL_SUITE.py) (`citation_firewall_violations == 0`).
+2. **`[LOCAL_APP_SANDBOX — закрытый бэкенд стенда CD 2.19, вне публичного аудит-репо]`:** в локальных файлах `backend/commands.py:52–79, 286–292` (а также `tree.py`, `ai.py`, `thinking.py`, `coordinator.py`, `memory.py`, `colloquium_decomposer.py`) введён замок `require(origin in _RAW_ORIGINS, 'Барьер RAW != Proposal...')` (`pytest tests/test_causal_node_v7_and_firewall.py tests/test_core.py -> 12/12 PASS`).
 
 ---
 `Control Phrase MOD-04`: `CANARY_V7_MOD04_3E6A_TARSKI_ENVELOPE_FIREWALL`

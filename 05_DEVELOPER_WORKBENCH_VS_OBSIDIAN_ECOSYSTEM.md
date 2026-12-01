@@ -31,9 +31,9 @@
 
 ## 3. `[→] Три внедрённых механизма в коде стенда и UX (`v7.0`)**
 
-### 3.1. Чистый экспорт в GitHub-Flavored Markdown (`0%` сырого HTML) — УЖЕ В КОДЕ (`frontend/diagramExportMarkdown.ts`)
-- В `DiagramExportButton.tsx` и `diagramExport.ts` внедрён формат **`Markdown (GFM) · для Git и Obsidian`**, а внутри ZIP-архива файлы `notes/*.md` и корневой `MAP.md` переведены на чистый генератор `renderGraphMarkdownGFM` / `renderNodeMarkdownGFM` (**`0` тегов `<article>`, `<aside>`, `<svg>`**, проверено автотестом `tests/gfm-export-and-polarity.mjs -> PASS`).
-- Сохраняется полная 3-слойная структура `# Карта -> ## Модель -> ### Класс -> #### [kind] Узел`, `.h-Суть` и моноширинная сигнатура, полярные связи (`↑ supports`, `✕ contradicts`, `→ depends_on`), сквозные аспекты и кодовые якоря `` `include/coro/task.hpp:42` ``.
+### 3.1. Чистый экспорт в GitHub-Flavored Markdown (`0%` сырого HTML)
+- **Публичный исполняемый эталон в этом репозитории:** функция `render_three_layer_gfm_markdown` в [`09_EXECUTABLE_CAUSAL_NODE_V7_AND_FIREWALL_SUITE.py`](./09_EXECUTABLE_CAUSAL_NODE_V7_AND_FIREWALL_SUITE.py) проверяется автотестом на отсутствие HTML-тегов (`gfm_html_tags_found == 0`), сохранение 3-слойной иерархии `L3 Модель -> L2 Класс -> L1 Узел`, полярности `×4 (3↑ · 1✕)` и кодовых якорей `file:line`.
+- **`[LOCAL_APP_SANDBOX — закрытый фронтенд CD 2.19]`:** зеркальный TypeScript-генератор внедрён в `frontend/diagramExportMarkdown.ts` и `DiagramExportButton.tsx`.
 
 ### 3.2. Вход «Первая польза меньше чем за 90 секунд» (`Cold-Start Zero-Schema`)
 Первая сессия нового пользователя больше НЕ открывает пустой холст с требованием создавать Модели и Классы:
@@ -44,7 +44,8 @@
 ### 3.3. Инспектор папок `FolderInspectorFlyout` — точные числа первоисточников
 - Навигация по папкам классов опирается раздельно на:
   1) **Benn, Bergman, Glazer et al. (2015)** (*Scientific Reports*, `doi:10.1038/srep14719`, $N = 17$, fMRI: папки активируют парагиппокампальные зоны пространственной ориентации, тогда как текстовый поиск нагружает левую нижнюю лобную извилину);
-  2) **Bergman & Dvir (2024)** (*Human–Computer Interaction*, `doi:10.1080/07370024.2024.2379838`, $N = 100$: контрольная группа прибегает к поиску лишь в **`5%`** задач извлечения и имеет **`6%`** сбоев навигации против **`23%`** у гипер-поисковиков).
+  2) **Bergman & Dvir (2024)** (*Human–Computer Interaction*, `doi:10.1080/07370024.2024.2379838`, скрининг $N = 918$, тест EPIR на $N = 100$: $50$ гипер-поисковиков против $50$ контроля) — дословная цитата из оригинала:
+     > *"On average, the search percentage in the retrieval task for the hyper-searchers (67%) was over 13 times higher than for the control group (5%). ... As a result, their average navigation failure percentage (23%) was almost 4 times higher than the control group (6%)."*
 
 ---
 

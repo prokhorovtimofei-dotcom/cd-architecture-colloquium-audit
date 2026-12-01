@@ -9,37 +9,32 @@
 ## 1. Формулировка работы как проверяемой научно-инженерной теории (`H1..H5` в редакции `v7.0`)
 
 1. **`H1` (Расслоённая 3-слойная пространственная организация):** сочетание 3 уровней геометрических контейнеров на одном холсте (`Объект τ=0 ⊂ Класс τ=1 ⊂ Модель τ=2`) с ортогональной булевой полурешёткой сквозных аспектов (`primary_class_id × aspect_tags`, `0` дублей карточек) и полярным подъёмом рёбер (`3↑ · 1✕`, Elmqvist & Fekete `2010`) сохраняет ментальную карту (`0px` сдвига, Misue et al. `1995`) и предотвращает маскировку противоречий при обзоре сверху. *(Число `3` заявляется как продуктово-эргономическое ограничение одного холста, проверяемое в эксперименте, а не теорема логики.)*
-2. **`H2` (Реактивная хирургия понимания `CausalNode v7.0`):** представление единицы сложного знания как реактивного узла с 23-рёберным ациклическим графом зависимостей слотов (`Slot-DAG`), двухфазными свидетелями рёбер `EdgeWitness`, досрочным отсечением `Early Cutoff` (Mokhov et al. `2018`), дихотомическим деревом 10 затыков `B1..B10` (`S0` опровержение ложной модели + `S7` 2D-трасса гонок) и 3 адаптивными режимами обхода (`NOVICE_LADDER`, `PSI_TRY_FIRST`, `EXPERT_H_HEADER`) устраняет как разрушительную регенерацию всего текста в чате, так и тихое протухание соседних слотов (`0` ложно-зелёных статусов).
+2. **`H2` (Реактивная хирургия понимания `CausalNode v7.2`):** представление единицы сложного знания как реактивного узла с 8-ранговым 24-рёберным ациклическим графом зависимостей слотов (`Slot-DAG`: включая `S0->S3`, `S5->S6`, `S6->S7`), двухфазными свидетелями рёбер `EdgeWitness`, транзитивным `stale` и `Early Cutoff` (Mokhov et al. `2018`), дихотомическим деревом 10 затыков `B1..B10` и 3 адаптивными режимами обхода устраняет как разрушительную регенерацию всего текста в чате, так и тихое протухание соседних слотов (`0` ложно-зелёных статусов).
 3. **`H3` (Двухкомпонентное структурное переключение представления $\vec{\Sigma}(G)$):** выбор между линейным стеком, 2D-трассой акторов, иерархическим графом Сугиямы (с локальным свёртыванием плотных двудольных биклик $U \to W$ в матричный Хаб компромисса $CR(\theta)$, доказанным на просадке ползучести титана `Ti-6242S` при $450^\circ\text{C}$ с `25.33` до `20.93 < 25`) и полной матрицей морфизмов определяется парой инвариантов: маршрутно-акторной сложностью $(\beta_1(G), b(G), \alpha(G))$ и плотностью послойных пересечений $(c_{\text{Sug}}(G), \rho_{\text{cross}}(G))$ с калибруемыми порогами $\vec{\Theta}_{\text{UI}}$.
 4. **`H4` (Двухслойный эпистемический брандмауэр Тарского–Серля–Гёделя):** разделение входа на `EventEnvelope` (вес факта записи `1.0`) и `ClaimPayload` (`C1..C4`, ординальная шкала `T0=0.00, T1=0.35, T2=0.75, T3=0.95` с обнулением при выходе из области $\theta_0$ и правилом минимума Гёделя) блокирует самоотмывание гипотез как в пользовательском графе (`commands.py`), так и в научной документации (`quote ∈ Verified_Registry`).
 5. **`H5` (Двухэшелонная инструментальная связка с IDE/Git и Time Planner):** единое ядро `CausalNode v7.0` обслуживает высокочастотный учебно-инженерный вход (`< 90 с` без предварительной схемы + возвраты на День 2 и День 6 через `Time Planner`) и архитектурный режим `.h`-Верстака с чистым экспортом в `GitHub-Flavored Markdown` (`0%` HTML, якоря `file:line`).
 
 ---
 
-## 2. Реальное дерево файлов 3 контуров системы (обновлено под `v7.0`)
+## 2. Реальное дерево файлов 3 контуров системы (`[ПУБЛИЧНЫЙ КОНТУР В]` vs `[ЗАКРЫТЫЕ ЛОКАЛЬНЫЕ КОНТУРЫ А и Б]`)
+
+> **Важная граница проверяемости:** в этот открытый GitHub-репозиторий выложен только **`[КОНТУР В]`** (`MOD-01..11` + самодостаточное публичное ядро [`09_EXECUTABLE_CAUSAL_NODE_V7_AND_FIREWALL_SUITE.py`](./09_EXECUTABLE_CAUSAL_NODE_V7_AND_FIREWALL_SUITE.py)). Закрытый локальный код стенда приложения `[КОНТУР Б]` и рабочая база `[КОНТУР А]` показаны ниже только как карта общей архитектуры и не выдаются за файлы этого репозитория.
 
 ```text
 scratch/
-├── [КОНТУР А] cognitive-decomposer-os/        # Исследовательская и Продуктовая ОС (166+ файлов, vault_audit PASS)
-│   ├── GEMINI.md                              # [Ветка 1] Постоянный .h-маяк (10.9 КБ < 24 КБ; работает без хэштегов на L0)
-│   ├── _system/                               # [Ветка 2] COGNITIVE_PROFILE.md, ORCHESTRATOR_MAP.md, RESEARCH_TRAJECTORY.md, vault_audit.py
-│   ├── .agents/skills/                        # [Ветка 3] 10 замороженных скиллов-профессий (0 новых скиллов до когорты!)
-│   ├── knowledge_vault/                       # [Ветка 4] 25 выверенных карточек первоисточников + _INDEX.csv
-│   └── workspace/                             # [Ветка 5] Таблицы .xlsx, медиа-хранилище, главы книги 00..11, мастер-промпты
+├── [КОНТУР А · ЛОКАЛЬНО] cognitive-decomposer-os/  # Исследовательская и Продуктовая ОС (vault_audit PASS)
+│   ├── GEMINI.md                              # Постоянный .h-маяк (работает на L0 при открытом workspace/plugin)
+│   ├── _system/                               # COGNITIVE_PROFILE.md, ORCHESTRATOR_MAP.md, vault_audit.py
+│   ├── .agents/skills/                        # 10 замороженных скиллов-профессий (0 новых скиллов до когорты N=8!)
+│   ├── knowledge_vault/                       # 25 выверенных карточек первоисточников + _INDEX.csv
+│   └── workspace/                             # Таблицы .xlsx, главы книги 00..12
 │
-├── [КОНТУР Б] cd-isolated-sandbox/            # Боевой стенд приложения CD 2.19 (:8795, FastAPI + SQLite + React 19 + TS)
-│   ├── cd-app-dev/backend/
-│   │   ├── causal_node_v7.py                  #   [NEW v7.0] Реактивный CausalNodeV7, Slot-DAG, Early Cutoff, Tarski Firewall, Sigma(G)
-│   │   ├── commands.py + memory.py + tree.py  #   [PATCHED v7.0] Закрыта дыра origin=='USER' и барьер RAW != Proposal
-│   │   └── ai.py + thinking.py + colloquium_decomposer.py
-│   ├── cd-app-dev/frontend/
-│   │   ├── diagramExportMarkdown.ts           #   [NEW v7.0] 100% чистый GFM-генератор (Модель->Класс->Узел, file:line, 0% HTML)
-│   │   ├── liftedPolarity.ts + Canvas.tsx     #   [PATCHED v7.0] Полярный Edge-Lifting ×4 (3↑ · 1✕) + багровый сигнал конфликта + бюджеты 72/38
-│   │   └── canvas-clarity.css + KnowledgeModel.tsx + DiagramExportButton.tsx
-│   ├── cd-app-dev/tests/                      #   test_causal_node_v7_and_firewall.py (28/28 pytest PASS) + gfm-export-and-polarity.mjs (PASS)
-│   └── backups/v7_pre_patch_20261130/         #   Полный 1-шаговый откат всех затронутых файлов
+├── [КОНТУР Б · ЛОКАЛЬНО] cd-isolated-sandbox/ # Закрытый локальный стенд приложения CD 2.19 (:8795, FastAPI + React 19)
+│   ├── cd-app-dev/backend/causal_node_v7.py   # Синхронизирован с публичным 09_...py (v7.2, 24-edge Slot-DAG)
+│   ├── cd-app-dev/backend/commands.py         # Барьер RAW != Proposal (pytest core+v7.2 12/12 PASS)
+│   └── cd-app-dev/frontend/                   # diagramExportMarkdown.ts, liftedPolarity.ts, Canvas.tsx
 │
-└── [КОНТУР В] cd-architecture-colloquium-audit/ # Этот самопроверяемый публичный репозиторий (01..08.md + 09_...py)
+└── [КОНТУР В · ПУБЛИЧНО ЗДЕСЬ] cd-architecture-colloquium-audit/ # Самопроверяемый публичный пакет v7.2 (01..11 + 09_...py)
 ```
 
 ---
@@ -72,7 +67,7 @@ scratch/
     - **Horace He & Thinking Machines Lab (2025)** (`doi:10.64434/tml.20250910`): `80` уникальных ответов на `1 000` прогонов при `T = 0` из-за отсутствия batch-инвариантности редукций в GPU-ядрах;
     - **Liu et al. (2024)** (*TACL*, `doi:10.1162/tacl_a_00638`, *Lost in the Middle*) + **Sharma et al. (2023)** (`arXiv:2310.13548`, *Sycophancy*).
 17. **`SRC-ST-001` · Goedhoop, Arbab & Willuhn (2023)** (***The Journal of Neuroscience*** 43(21):3922–3932, `doi:10.1523/JNEUROSCI.1527-22.2023`, `PMC10217991`): $N=25$ самцов крыс, `FSCV` в nucleus accumbens — 5-с плато дофамина только в оперантной задаче (`[ANIMAL_NEUROBIOLOGY_PARALLEL]`, строго без переноса цифр памяти людей).
-18. **`SRC-BK-001..007` и `SRC-AR-001`:** Ravikant/Lembke/Abdaal (`SRC-BK-001`); Bergman & Whittaker `2016` + Benn, Bergman, Glazer et al. `2015` ($N=17$ fMRI) + Bergman & Dvir `2024` ($N=100$, `5%` поиска, `6% vs 23%` сбоев папок) (`SRC-BK-002`); Yablonski `2024` / Mark `2023` / Tversky `2019` (`SRC-BK-003`); Forte `2023` / Ahrens `2022` (`SRC-BK-004`); Booch `2007` / Alexander `1965` (`SRC-BK-005`); Barabási `2016` (`SRC-BK-006`); Quine `1978` / Peirce `CP 5.189` (`SRC-BK-007`); полевой разбор `Habr #1113532` и багов голосовых ботов Obsidian (`SRC-AR-001`).
+18. **`SRC-BK-001..007` и `SRC-AR-001`:** Ravikant/Lembke/Abdaal (`SRC-BK-001`); Bergman & Whittaker `2016` + Benn, Bergman, Glazer et al. `2015` ($N=17$ fMRI) + **Bergman & Dvir `2024`** (`doi:10.1080/07370024.2024.2379838`, скрининг $N=918$, выборка $N=100$, дословно: *"On average, the search percentage in the retrieval task for the hyper-searchers (67%) was over 13 times higher than for the control group (5%). ... As a result, their average navigation failure percentage (23%) was almost 4 times higher than the control group (6%)."*) (`SRC-BK-002`); Yablonski `2024` / Mark `2023` / Tversky `2019` (`SRC-BK-003`); Forte `2023` / Ahrens `2022` (`SRC-BK-004`); Booch `2007` / Alexander `1965` (`SRC-BK-005`); Barabási `2016` (`SRC-BK-006`); Quine `1978` / Peirce `CP 5.189` (`SRC-BK-007`); полевой разбор `Habr #1113532` и багов голосовых ботов Obsidian (`SRC-AR-001`).
 
 ---
 

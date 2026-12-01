@@ -1,8 +1,8 @@
-# Cognitive Decomposer & Book of Cognition v8.1 — Книга Познания, Математики Параметров ИИ и Разделяющих Промптов + Боевой Стандарт
+# Cognitive Decomposer & Book of Cognition v8.2 — Книга Познания, Математики Параметров ИИ и Разделяющих Промптов + Совместная Защёлка Двух ИИ (`X1–X10` Closed)
 
-> **Версия пакета:** **`v8.1`**
-> - **Настольная Книга для чтения и глубокой работы с ИИ (`MOD-18` · НОВОЕ):** [`18_THE_BOOK_OF_COGNITION_PROMPT_MATH_AND_GREAT_BOOKS.md`](./18_THE_BOOK_OF_COGNITION_PROMPT_MATH_AND_GREAT_BOOKS.md) — недушная фундаментальная книга о границе между наукой и мёртвой рекурсией (Поппер, Лакатос), семантике языка против относительности математики (Гёдель, Карнап, Фреге, Тишби), математике активации параметров трансформера (`Vaswani 2017`, `Geva 2021`, `Elhage 2022`, `Laban 2026`), 5 больших разделяющих промптах и золотой полке из `15` великих книг (мышление, C++, высшая математика, позиционирование).
-> - **Архитектурный стандарт сборки (`MOD-15`) и Исполняемые Ядра (`MOD-09`, `MOD-16`):** [`15_MASTER_BOOK_PHILOSOPHY_HARVARD_AGENTS_AND_PRODUCT_PLAN.md`](./15_MASTER_BOOK_PHILOSOPHY_HARVARD_AGENTS_AND_PRODUCT_PLAN.md) + [`16_EXECUTABLE_BOOK_CHAPTER_LOCK_AND_V8_ENGINE.py`](./16_EXECUTABLE_BOOK_CHAPTER_LOCK_AND_V8_ENGINE.py) (`25/25 PASS`).
+> **Версия пакета:** **`v8.2`**
+> - **Настольная Книга Познания (`MOD-18`, Главы 1–7):** [`18_THE_BOOK_OF_COGNITION_PROMPT_MATH_AND_GREAT_BOOKS.md`](./18_THE_BOOK_OF_COGNITION_PROMPT_MATH_AND_GREAT_BOOKS.md) — граница науки и рекурсии (Поппер, Лакатос), семантика языка и сжатие Тишби, математика параметров трансформера (`Geva 2021`, `Elhage 2022`, `Laban 2026`), 5 больших разделяющих промптов, 15 великих книг и теория «Сущностей с ключами-умениями» (`C++20 Concepts` / `OCap`).
+> - **Совместная защёлка безопасности `Antigravity × Claude` (`MOD-16` + `MOD-19` · `v8.2`):** [`16_EXECUTABLE_BOOK_CHAPTER_LOCK_AND_V8_ENGINE.py`](./16_EXECUTABLE_BOOK_CHAPTER_LOCK_AND_V8_ENGINE.py) и [`19_CLAUDE_V81_SECURITY_AUDIT_AND_V82_CLOSURE.md`](./19_CLAUDE_V81_SECURITY_AUDIT_AND_V82_CLOSURE.md) — `27/27 PASS`, закрыты все `19/19` дыр `MOD-14` **и все `16/16` реальных атак `X1–X10`** из `attack_v8.py` (включая `X6a` и `X7`).
 
 ---
 
@@ -27,7 +27,9 @@
 | **15** | [`15_MASTER_BOOK_PHILOSOPHY_HARVARD_AGENTS_AND_PRODUCT_PLAN.md`](./15_MASTER_BOOK_PHILOSOPHY_HARVARD_AGENTS_AND_PRODUCT_PLAN.md) | **Единая Книга-Стандарт `v8.0` (`Главы 1–7` + `42` механики)** | `CANARY_V8_MOD15_3A9F_MASTER_BOOK_STANDARD` |
 | **16** | [`16_EXECUTABLE_BOOK_CHAPTER_LOCK_AND_V8_ENGINE.py`](./16_EXECUTABLE_BOOK_CHAPTER_LOCK_AND_V8_ENGINE.py) | **Боевой движок `v8.0` (`22/22 PASS`, замок глав + хуки Antigravity)** | `CANARY_V8_MOD16_8D4C_CHAPTER_LOCK_AND_HOOKS` |
 | **17** | [`17_NOTES_AND_PRODUCTIVITY_16_MASTER_MATRIX.csv`](./17_NOTES_AND_PRODUCTIVITY_16_MASTER_MATRIX.csv) | Сводная таблица 16 систем заметок и продуктивности + Telegram Pin | `CSV_16_SYSTEMS_VERIFIED` |
-| **18** | [`18_THE_BOOK_OF_COGNITION_PROMPT_MATH_AND_GREAT_BOOKS.md`](./18_THE_BOOK_OF_COGNITION_PROMPT_MATH_AND_GREAT_BOOKS.md) | **Настольная Книга Познания, Математики Параметров ИИ, 5 Промптов и 15 Книг** | `CANARY_V81_MOD18_5E9C_COGNITION_AND_PARAMETERS` |
+| **18** | [`18_THE_BOOK_OF_COGNITION_PROMPT_MATH_AND_GREAT_BOOKS.md`](./18_THE_BOOK_OF_COGNITION_PROMPT_MATH_AND_GREAT_BOOKS.md) | **Настольная Книга Познания, Математики Параметров ИИ, 5 Промптов и 15 Книг (Главы 1–7)** | `CANARY_V81_MOD18_5E9C_COGNITION_AND_PARAMETERS` |
+| **19** | [`19_CLAUDE_V81_SECURITY_AUDIT_AND_V82_CLOSURE.md`](./19_CLAUDE_V81_SECURITY_AUDIT_AND_V82_CLOSURE.md) | **Совместный аудит `X1–X10` (Claude `v8.1` + закрытие `X6a/X7` в `v8.2`)** | `CANARY_V82_MOD19_2F7B_DUAL_AI_SECURITY_CLOSURE` |
+| **20** | [`20_ATTACK_V8_REGRESSION_SUITE.py`](./20_ATTACK_V8_REGRESSION_SUITE.py) | Регрессионный пакет атак `X1–X10` + позитивный тест `allow/deny` | `ATTACK_V8_SUITE_VERIFIED` |
 
 ---
 

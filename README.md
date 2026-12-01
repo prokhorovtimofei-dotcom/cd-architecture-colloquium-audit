@@ -1,9 +1,8 @@
-# Cognitive Decomposer & Master Book Standard v8.0 — Философия Познания, Гарвардская Модульность Агентов, База 16 Систем, Блокиратор Глав от Рекурсии и Боевой План (42 Механики)
+# Cognitive Decomposer & Book of Cognition v8.1 — Книга Познания, Математики Параметров ИИ и Разделяющих Промптов + Боевой Стандарт
 
-> **Версия пакета:** **`v8.0`**
-> - **Единая Книга-Стандарт (`MOD-15`):** [`15_MASTER_BOOK_PHILOSOPHY_HARVARD_AGENTS_AND_PRODUCT_PLAN.md`](./15_MASTER_BOOK_PHILOSOPHY_HARVARD_AGENTS_AND_PRODUCT_PLAN.md) — сводит воедино всю накопленную работу, философию познания ($O(N^2) \to O(N)$), Гарвардскую школу модульной декомпозиции и командной работы агентов (`Baldwin & Clark 2000`, `Hackman 2002`, `Parnas 1972`, `Brooks 1975/1995`, `Laban et al. 2025/2026`, `MAST 2025`), сводную базу `16` приложений заметок и продуктивности, блок-схему «Горшка / Реактора сборки холста», мост `Antigravity ↔ Claude`, умный закреп в Telegram (`pinChatMessage` + тихий 1-тап опрос) и полный план сборки всех `42` механик (`WAVE 1–5`).
-> - **Кодовый Блокиратор Глав от Рекурсии и Доказательный Движок `v8.0` (`MOD-16`):** [`16_EXECUTABLE_BOOK_CHAPTER_LOCK_AND_V8_ENGINE.py`](./16_EXECUTABLE_BOOK_CHAPTER_LOCK_AND_V8_ENGINE.py) — закрывает все `19/19` замечаний `MOD-14` (`A1–A12` + `R1–R7`), блокирует прыжки между главами `CH-01..CH-07` с сохранением попутных мыслей в `ParkedIdeaInbox` и исполняет реальные системные хуки Antigravity (`SessionStart` + `PreToolUse`).
-> - **Сводная таблица 16 систем (`MOD-17`):** [`17_NOTES_AND_PRODUCTIVITY_16_MASTER_MATRIX.csv`](./17_NOTES_AND_PRODUCTIVITY_16_MASTER_MATRIX.csv).
+> **Версия пакета:** **`v8.1`**
+> - **Настольная Книга для чтения и глубокой работы с ИИ (`MOD-18` · НОВОЕ):** [`18_THE_BOOK_OF_COGNITION_PROMPT_MATH_AND_GREAT_BOOKS.md`](./18_THE_BOOK_OF_COGNITION_PROMPT_MATH_AND_GREAT_BOOKS.md) — недушная фундаментальная книга о границе между наукой и мёртвой рекурсией (Поппер, Лакатос), семантике языка против относительности математики (Гёдель, Карнап, Фреге, Тишби), математике активации параметров трансформера (`Vaswani 2017`, `Geva 2021`, `Elhage 2022`, `Laban 2026`), 5 больших разделяющих промптах и золотой полке из `15` великих книг (мышление, C++, высшая математика, позиционирование).
+> - **Архитектурный стандарт сборки (`MOD-15`) и Исполняемые Ядра (`MOD-09`, `MOD-16`):** [`15_MASTER_BOOK_PHILOSOPHY_HARVARD_AGENTS_AND_PRODUCT_PLAN.md`](./15_MASTER_BOOK_PHILOSOPHY_HARVARD_AGENTS_AND_PRODUCT_PLAN.md) + [`16_EXECUTABLE_BOOK_CHAPTER_LOCK_AND_V8_ENGINE.py`](./16_EXECUTABLE_BOOK_CHAPTER_LOCK_AND_V8_ENGINE.py) (`25/25 PASS`).
 
 ---
 
@@ -28,6 +27,7 @@
 | **15** | [`15_MASTER_BOOK_PHILOSOPHY_HARVARD_AGENTS_AND_PRODUCT_PLAN.md`](./15_MASTER_BOOK_PHILOSOPHY_HARVARD_AGENTS_AND_PRODUCT_PLAN.md) | **Единая Книга-Стандарт `v8.0` (`Главы 1–7` + `42` механики)** | `CANARY_V8_MOD15_3A9F_MASTER_BOOK_STANDARD` |
 | **16** | [`16_EXECUTABLE_BOOK_CHAPTER_LOCK_AND_V8_ENGINE.py`](./16_EXECUTABLE_BOOK_CHAPTER_LOCK_AND_V8_ENGINE.py) | **Боевой движок `v8.0` (`22/22 PASS`, замок глав + хуки Antigravity)** | `CANARY_V8_MOD16_8D4C_CHAPTER_LOCK_AND_HOOKS` |
 | **17** | [`17_NOTES_AND_PRODUCTIVITY_16_MASTER_MATRIX.csv`](./17_NOTES_AND_PRODUCTIVITY_16_MASTER_MATRIX.csv) | Сводная таблица 16 систем заметок и продуктивности + Telegram Pin | `CSV_16_SYSTEMS_VERIFIED` |
+| **18** | [`18_THE_BOOK_OF_COGNITION_PROMPT_MATH_AND_GREAT_BOOKS.md`](./18_THE_BOOK_OF_COGNITION_PROMPT_MATH_AND_GREAT_BOOKS.md) | **Настольная Книга Познания, Математики Параметров ИИ, 5 Промптов и 15 Книг** | `CANARY_V81_MOD18_5E9C_COGNITION_AND_PARAMETERS` |
 
 ---
 

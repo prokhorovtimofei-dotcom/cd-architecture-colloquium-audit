@@ -1,12 +1,14 @@
-# Cognitive Decomposer & Book of Cognition v8.2 — Книга Познания, Математики Параметров ИИ и Разделяющих Промптов + Совместная Защёлка Двух ИИ (`X1–X10` Closed)
+# Cognitive Decomposer & Symbiosis OS v8.3 — Познание, Универсальный Промпт Разработки, Дерево Профессий («Мы создаём свою математику сами») и Боевая Доработка CD + Time Planner
 
-> **Версия пакета:** **`v8.2`**
-> - **Настольная Книга Познания (`MOD-18`, Главы 1–7):** [`18_THE_BOOK_OF_COGNITION_PROMPT_MATH_AND_GREAT_BOOKS.md`](./18_THE_BOOK_OF_COGNITION_PROMPT_MATH_AND_GREAT_BOOKS.md) — граница науки и рекурсии (Поппер, Лакатос), семантика языка и сжатие Тишби, математика параметров трансформера (`Geva 2021`, `Elhage 2022`, `Laban 2026`), 5 больших разделяющих промптов, 15 великих книг и теория «Сущностей с ключами-умениями» (`C++20 Concepts` / `OCap`).
-> - **Совместная защёлка безопасности `Antigravity × Claude` (`MOD-16` + `MOD-19` · `v8.2`):** [`16_EXECUTABLE_BOOK_CHAPTER_LOCK_AND_V8_ENGINE.py`](./16_EXECUTABLE_BOOK_CHAPTER_LOCK_AND_V8_ENGINE.py) и [`19_CLAUDE_V81_SECURITY_AUDIT_AND_V82_CLOSURE.md`](./19_CLAUDE_V81_SECURITY_AUDIT_AND_V82_CLOSURE.md) — `27/27 PASS`, закрыты все `19/19` дыр `MOD-14` **и все `16/16` реальных атак `X1–X10`** из `attack_v8.py` (включая `X6a` и `X7`).
+> **Версия пакета:** **`v8.3`**
+> - **Настольная Книга Познания (`MOD-18`, Главы 1–7):** [`18_THE_BOOK_OF_COGNITION_PROMPT_MATH_AND_GREAT_BOOKS.md`](./18_THE_BOOK_OF_COGNITION_PROMPT_MATH_AND_GREAT_BOOKS.md) — семантика языка, математика параметров трансформера, 5 разделяющих промптов, 15 книг и теория «Сущностей с ключами-умениями» (`Capability-Keyed Entities`).
+> - **Книга Универсальной Разработки Любого Продукта (`MOD-21` · Том 2):** [`21_UNIVERSAL_PRODUCT_DEVELOPMENT_BOOK_AND_MASTER_PROMPT.md`](./21_UNIVERSAL_PRODUCT_DEVELOPMENT_BOOK_AND_MASTER_PROMPT.md) — что и как искать (`T0..T3`), как писать ответы с шапкой глав, когда открывается переход к следующей задаче, разделение чатов (`Разработка / Дизайн / Исследование / Аудит / Бизнес`) и Универсальный Мастер-Промпт.
+> - **Дерево Профессий и Тезис Маркетинга (`MOD-22`):** [`22_PROFESSION_TREE_AND_MARKETING_MANIFESTO.md`](./22_PROFESSION_TREE_AND_MARKETING_MANIFESTO.md) — файловая система под каждую профессию и тезис бренда основателя **«Мы создаём свою математику сами»**.
+> - **Единое Досье Доработки Продукта `CD + Time Planner` (`MOD-23`):** [`23_PRODUCT_COMPLETION_PROOF_AND_SYMBIOSIS_DOSSIER_V83.md`](./23_PRODUCT_COMPLETION_PROOF_AND_SYMBIOSIS_DOSSIER_V83.md) — полный цикл блока, умные подсказки в 1 клик, вынос выделенного текста в блок, фото/видео (`MP4/WebM` + касты `V1–V4`)/файлы до `50 МБ`, магнитный drag, `Time Planner + Telegram Pin` и чёткий хвост под чистовой дизайн.
 
 ---
 
-## Карта всех 17 файлов репозитория (`v8.0`)
+## Карта всех 24 файлов репозитория (`v8.3`)
 
 | № | Файл в корне `main` | Назначение | Токен целостности (`Canary`) |
 | :-: | :--- | :--- | :---: |
@@ -24,19 +26,23 @@
 | **12** | [`12_PROMPTING_REGULATION_VECTOR_DEEPENER_AND_STAGE_JOURNAL.md`](./12_PROMPTING_REGULATION_VECTOR_DEEPENER_AND_STAGE_JOURNAL.md) | Единый регламент промптинга, дерева файлов и рычагов `L0..L7` | `CANARY_V7_MOD12_9E2A_STAGE_CLOSURE_ENGINE` |
 | **13** | [`13_EXECUTABLE_PROMPTING_PIPELINE_AND_STAGE_JOURNAL.py`](./13_EXECUTABLE_PROMPTING_PIPELINE_AND_STAGE_JOURNAL.py) | Базовый прототип конвейера этапов `v7.3` | `CANARY_V7_MOD13_4B8D_EXECUTABLE_STAGE_PIPELINE` |
 | **14** | [`14_STAGE_ENGINE_V74_AUDIT_AND_UPGRADE.md`](./14_STAGE_ENGINE_V74_AUDIT_AND_UPGRADE.md) | Аудит `MOD-14` (`12` контрпримеров `A1–A12` и `7` дыр `R1–R7`) | `CANARY_V74_MOD14_7C1E_EVIDENCE_GATES` |
-| **15** | [`15_MASTER_BOOK_PHILOSOPHY_HARVARD_AGENTS_AND_PRODUCT_PLAN.md`](./15_MASTER_BOOK_PHILOSOPHY_HARVARD_AGENTS_AND_PRODUCT_PLAN.md) | **Единая Книга-Стандарт `v8.0` (`Главы 1–7` + `42` механики)** | `CANARY_V8_MOD15_3A9F_MASTER_BOOK_STANDARD` |
-| **16** | [`16_EXECUTABLE_BOOK_CHAPTER_LOCK_AND_V8_ENGINE.py`](./16_EXECUTABLE_BOOK_CHAPTER_LOCK_AND_V8_ENGINE.py) | **Боевой движок `v8.0` (`22/22 PASS`, замок глав + хуки Antigravity)** | `CANARY_V8_MOD16_8D4C_CHAPTER_LOCK_AND_HOOKS` |
+| **15** | [`15_MASTER_BOOK_PHILOSOPHY_HARVARD_AGENTS_AND_PRODUCT_PLAN.md`](./15_MASTER_BOOK_PHILOSOPHY_HARVARD_AGENTS_AND_PRODUCT_PLAN.md) | Единая Книга-Стандарт `v8.0` (`Главы 1–7` + `42` механики) | `CANARY_V8_MOD15_3A9F_MASTER_BOOK_STANDARD` |
+| **16** | [`16_EXECUTABLE_BOOK_CHAPTER_LOCK_AND_V8_ENGINE.py`](./16_EXECUTABLE_BOOK_CHAPTER_LOCK_AND_V8_ENGINE.py) | Боевой движок `v8.2` (`27/27 PASS`, `0/18` дыр `X1–X10`) | `CANARY_V8_MOD16_8D4C_CHAPTER_LOCK_AND_HOOKS` |
 | **17** | [`17_NOTES_AND_PRODUCTIVITY_16_MASTER_MATRIX.csv`](./17_NOTES_AND_PRODUCTIVITY_16_MASTER_MATRIX.csv) | Сводная таблица 16 систем заметок и продуктивности + Telegram Pin | `CSV_16_SYSTEMS_VERIFIED` |
-| **18** | [`18_THE_BOOK_OF_COGNITION_PROMPT_MATH_AND_GREAT_BOOKS.md`](./18_THE_BOOK_OF_COGNITION_PROMPT_MATH_AND_GREAT_BOOKS.md) | **Настольная Книга Познания, Математики Параметров ИИ, 5 Промптов и 15 Книг (Главы 1–7)** | `CANARY_V81_MOD18_5E9C_COGNITION_AND_PARAMETERS` |
-| **19** | [`19_CLAUDE_V81_SECURITY_AUDIT_AND_V82_CLOSURE.md`](./19_CLAUDE_V81_SECURITY_AUDIT_AND_V82_CLOSURE.md) | **Совместный аудит `X1–X10` (Claude `v8.1` + закрытие `X6a/X7` в `v8.2`)** | `CANARY_V82_MOD19_2F7B_DUAL_AI_SECURITY_CLOSURE` |
+| **18** | [`18_THE_BOOK_OF_COGNITION_PROMPT_MATH_AND_GREAT_BOOKS.md`](./18_THE_BOOK_OF_COGNITION_PROMPT_MATH_AND_GREAT_BOOKS.md) | Настольная Книга Познания, Математики Параметров ИИ и 15 Книг | `CANARY_V81_MOD18_5E9C_COGNITION_AND_PARAMETERS` |
+| **19** | [`19_CLAUDE_V81_SECURITY_AUDIT_AND_V82_CLOSURE.md`](./19_CLAUDE_V81_SECURITY_AUDIT_AND_V82_CLOSURE.md) | Совместный аудит `X1–X10` (Claude `v8.1` + закрытие `X6a/X7` в `v8.2`) | `CANARY_V82_MOD19_2F7B_DUAL_AI_SECURITY_CLOSURE` |
 | **20** | [`20_ATTACK_V8_REGRESSION_SUITE.py`](./20_ATTACK_V8_REGRESSION_SUITE.py) | Регрессионный пакет атак `X1–X10` + позитивный тест `allow/deny` | `ATTACK_V8_SUITE_VERIFIED` |
+| **21** | [`21_UNIVERSAL_PRODUCT_DEVELOPMENT_BOOK_AND_MASTER_PROMPT.md`](./21_UNIVERSAL_PRODUCT_DEVELOPMENT_BOOK_AND_MASTER_PROMPT.md) | **Том 2: Универсальная разработка любого продукта + Мастер-Промпт** | `CANARY_V82_TOM2_UNIVERSAL_PRODUCT_DEV_STANDARD` |
+| **22** | [`22_PROFESSION_TREE_AND_MARKETING_MANIFESTO.md`](./22_PROFESSION_TREE_AND_MARKETING_MANIFESTO.md) | **Дерево Профессий и Маркетинг («Мы создаём свою математику сами»)** | `CANARY_V83_MOD22_PROFESSION_VAULT_OWN_MATH` |
+| **23** | [`23_PRODUCT_COMPLETION_PROOF_AND_SYMBIOSIS_DOSSIER_V83.md`](./23_PRODUCT_COMPLETION_PROOF_AND_SYMBIOSIS_DOSSIER_V83.md) | **Единое Досье Доработки Продукта `CD + TP v8.3` и Дизайн-Хвост** | `CANARY_V83_MOD23_FULL_PRODUCT_DOSSIER` |
 
 ---
 
-## Быстрый запуск всех трёх исполняемых контуров (`0` внешних зависимостей)
+## Быстрый запуск всех исполняемых контуров (`0` внешних зависимостей)
 
 ```bash
 PYTHONHASHSEED=0 python -I 09_EXECUTABLE_CAUSAL_NODE_V7_AND_FIREWALL_SUITE.py
 PYTHONHASHSEED=0 python -I 13_EXECUTABLE_PROMPTING_PIPELINE_AND_STAGE_JOURNAL.py
 PYTHONHASHSEED=0 python -I 16_EXECUTABLE_BOOK_CHAPTER_LOCK_AND_V8_ENGINE.py
+PYTHONHASHSEED=0 python -I 20_ATTACK_V8_REGRESSION_SUITE.py 16_EXECUTABLE_BOOK_CHAPTER_LOCK_AND_V8_ENGINE.py
 ```

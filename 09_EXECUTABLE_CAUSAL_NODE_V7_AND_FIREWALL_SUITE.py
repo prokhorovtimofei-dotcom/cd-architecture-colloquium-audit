@@ -663,6 +663,8 @@ EXPECTED_CANARIES: dict[str, str] = {
     "10_PHILOSOPHY_MATH_BUSINESS_AND_MUTABLE_LOGIC_AGENCY.md": "CANARY_V7_MOD10_4D8E_TRIPLE_CLOSURE_MUTABLE_LOGIC",
     "11_AI_TO_AI_COLLOQUIUM_MEMO_AND_OPEN_QUESTIONS.md": "CANARY_V7_MOD11_7A3B_PEER_AI_DIALOGUE",
     "12_PROMPTING_REGULATION_VECTOR_DEEPENER_AND_STAGE_JOURNAL.md": "CANARY_V7_MOD12_9E2A_STAGE_CLOSURE_ENGINE",
+    "14_STAGE_ENGINE_V74_AUDIT_AND_UPGRADE.md": "CANARY_V74_MOD14_7C1E_EVIDENCE_GATES",
+    "15_MASTER_BOOK_PHILOSOPHY_HARVARD_AGENTS_AND_PRODUCT_PLAN.md": "CANARY_V8_MOD15_3A9F_MASTER_BOOK_STANDARD",
 }
 
 BANNED_CLAIMS_REGEX: tuple[tuple[str, str], ...] = (
@@ -685,7 +687,11 @@ def audit_markdown_package(repo_dir: pathlib.Path) -> list[str]:
         content = fpath.read_text(encoding="utf-8")
         if canary not in content:
             errors.append(f"Missing Canary token {canary} in {fname}")
-        if fname not in ("06_EXTERNAL_AI_STRICT_AUDIT_PROTOCOL.md", "08_AUDIT_ROUND1_CHANGELOG_AND_PROOFS.md"):
+        if fname not in (
+            "06_EXTERNAL_AI_STRICT_AUDIT_PROTOCOL.md",
+            "08_AUDIT_ROUND1_CHANGELOG_AND_PROOFS.md",
+            "14_STAGE_ENGINE_V74_AUDIT_AND_UPGRADE.md",
+        ):
             for pattern, reason in BANNED_CLAIMS_REGEX:
                 if re.search(pattern, content, flags=re.IGNORECASE):
                     errors.append(f"{fname}: Banned distortion detected ({reason})")

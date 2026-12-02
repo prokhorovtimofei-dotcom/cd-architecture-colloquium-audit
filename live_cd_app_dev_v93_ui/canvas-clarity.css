@@ -86,7 +86,7 @@
   overflow:hidden!important;font:450 15.5px/1.52 var(--cd-font-ui)!important;color:#D4DFEE!important;
   transition:color 280ms cubic-bezier(.22,1,.36,1)!important}
  .canvas-surface .thought-node:hover:not(.manual-compact) .thought-copy{color:#E4ECF8!important}
- .canvas-surface .thought-node.semantic-full:not(.manual-compact) .thought-copy{overflow-y:auto!important;scrollbar-width:thin!important;-webkit-mask-image:none!important;mask-image:none!important}
+ .canvas-surface .thought-node.semantic-full:not(.manual-compact) .thought-copy{overflow:hidden!important}
  .canvas-surface .thought-node .thought-copy.is-clamped-soft{
   -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 calc(100% - 28px),transparent 100%)!important;
   mask-image:linear-gradient(180deg,#000 0%,#000 calc(100% - 28px),transparent 100%)!important}

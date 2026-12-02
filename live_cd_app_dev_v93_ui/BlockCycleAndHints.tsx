@@ -567,21 +567,19 @@ export function SmartBlockCycleOverlay({
      disabled={busy}
      onClick={()=>void spawnContinuation({label:'Свой блок',kind:'thought',rel:'leads_to',relLabel:'ведёт к',placeholder:'Что пришло в голову?'})}
     >
-     Свой блок
+     + Свой шаг
     </button>
-    <span aria-hidden="true">·</span>
     <button
      type="button"
      onClick={()=>onThinkAction?onThinkAction([continueObj.id],'continue'):window.dispatchEvent(new CustomEvent('cd:card-think',{detail:{id:continueObj.id,op:'continue'}}))}
     >
-     Развить мысль
+     Развить
     </button>
-    <span aria-hidden="true">·</span>
     <button
      type="button"
      onClick={()=>window.dispatchEvent(new CustomEvent('cd:find-links-for',{detail:{id:continueObj.id}}))}
     >
-     Найти связи
+     Связи
     </button>
    </footer>
   </aside>;

@@ -1,0 +1,74 @@
+/* Single geometry reference for saturated body and coloured halo. */
+.canvas-surface .cable-color-glow{--cable-width:22px;opacity:.52;filter:blur(9px);transition:none!important;animation:none!important}
+.canvas-surface .cable-color-body{opacity:1;transition:none!important;animation:none!important}
+.canvas-surface .react-flow__edge .react-flow__edge-path{stroke:transparent!important;filter:none!important}
+.canvas-surface .react-flow__node-thought:before{content:'';position:absolute;inset:calc(-10px / var(--canvas-zoom,1));background:transparent;pointer-events:auto}
+.canvas-surface .thought-node .react-flow__handle.source{width:calc(20px / var(--canvas-zoom,1))!important;height:calc(20px / var(--canvas-zoom,1))!important;background:transparent!important;border:0!important;opacity:0;box-shadow:none!important}
+.canvas-surface .thought-node .react-flow__handle.source:hover,.canvas-surface .thought-node.is-selected .react-flow__handle.source{opacity:1}
+.canvas-surface .thought-node .react-flow__handle.source:after{content:'';position:absolute;inset:35%;border-radius:50%;background:var(--thought-accent);pointer-events:none}
+.canvas-surface .react-flow__resize-control.handle{width:20px!important;height:20px!important;min-width:20px!important;min-height:20px!important;background:transparent!important;border:0!important}
+.canvas-surface .react-flow__resize-control.handle:after{display:none!important;opacity:0!important}
+.canvas-surface .react-flow__resize-control.line{border-width:5px!important;border-color:transparent!important;opacity:0!important}
+
+.canvas-surface .distant-view .cable-label,.canvas-surface .distant-view .pipe-direction,.canvas-surface .distant-view .cable-color-glow{display:none!important}
+.canvas-surface .large-graph .thought-node{box-shadow:none!important}
+.canvas-surface .thought-node.semantic-overview .thought-copy,.canvas-surface .thought-node.semantic-overview footer{display:none!important}
+.canvas-surface .light-card header{display:flex;align-items:center;gap:24px;padding:28px;min-width:0;flex:1;overflow:hidden}.canvas-surface .light-card header svg{flex-shrink:0;color:var(--thought-accent)}.canvas-surface .light-card strong{font-size:clamp(40px,calc(18px / var(--canvas-zoom,1)),90px);line-height:1.15;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.canvas-surface .light-card p{font-size:32px;line-height:1.3;padding:0 28px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.canvas-surface .light-card>button{align-self:flex-end;margin:12px}
+.cable-reveal-mask{stroke-dasharray:1;stroke-dashoffset:0}.edge-created .cable-reveal-mask,.live-pipe .cable-reveal-mask{animation:edge-grow 250ms ease-out both}
+.cable-hover-direction{stroke-dasharray:.025 .975;opacity:0}.react-flow__edge:hover .cable-hover-direction{opacity:.75;animation:cable-direction-travel 2.8s linear infinite}@keyframes cable-direction-travel{to{stroke-dashoffset:-1}}
+@media(prefers-reduced-motion:reduce){.cable-reveal-mask,.cable-hover-direction{animation:none!important}}
+.canvas-surface .structure-replay .react-flow__node{animation:surface-arrive calc(220ms / var(--replay-speed,1)) ease-out both!important;animation-delay:calc(var(--replay-order,0)*80ms / var(--replay-speed,1))!important}
+html[data-render-quality=performance] .cable-color-glow,html[data-render-quality=performance] .cable-hover-direction{display:none}
+.canvas-surface .light-card.manual-compact p{display:none}
+/* Very distant overview: one static stroke, no gradient pieces, filters or markers. */
+html[data-animations=minimal] .canvas-surface .structure-replay .react-flow__node{animation:none!important}
+@media(prefers-reduced-motion:reduce){.canvas-surface .structure-replay .react-flow__node{animation:none!important}}
+
+/* Three paints share one route: diffuse light, saturated body, coloured core. */
+.canvas-surface .cable-color-core{--cable-width:4px;opacity:.95;filter:brightness(1.45) saturate(1.15);pointer-events:none}
+html[data-render-quality=performance] .cable-color-core{display:none}
+.canvas-surface .react-flow__node-thought>.thought-node{background:linear-gradient(130deg,color-mix(in srgb,var(--thought-accent) 9%,#061422),#070e1b 75%)!important;box-shadow:inset 0 0 18px color-mix(in srgb,var(--thought-accent) 10%,transparent),0 0 14px color-mix(in srgb,var(--thought-accent) 55%,transparent),0 0 34px color-mix(in srgb,var(--thought-accent) 14%,transparent)!important}
+.canvas-surface .react-flow__node-thought .thought-node .node-emblem{background:color-mix(in srgb,var(--thought-accent) 12%,#071323)!important;border:2px solid color-mix(in srgb,var(--thought-accent) 45%,transparent);border-radius:18px;box-shadow:inset 0 0 16px color-mix(in srgb,var(--thought-accent) 12%,transparent)!important}
+.canvas-surface .light-card header>svg{box-sizing:content-box;padding:12px;border:2px solid color-mix(in srgb,var(--thought-accent) 45%,transparent);border-radius:18px;background:color-mix(in srgb,var(--thought-accent) 10%,#071323)}
+.canvas-surface .light-card strong{font-weight:750;color:#f5f8ff}.canvas-surface .light-card p{color:#adcee7}
+html[data-canvas-interacting=true] .canvas-surface .react-flow__node.dragging>.thought-node{box-shadow:0 22px 30px #0009,0 0 12px color-mix(in srgb,var(--thought-accent) 40%,transparent)!important;transform:none}
+.canvas-surface .ambient-cloud.cyan{left:-40%;bottom:-28%;background:#00dce9}
+.canvas-surface .ambient-cloud.violet{left:14%;top:-70%;background:#286fff}
+.canvas-surface .ambient-cloud.red{right:-38%;top:-22%;background:#843eff}
+.canvas-surface .ambient-cloud.orange{background:#155bb9}
+.canvas-surface .ambient-viewport{background:#040c16;--ambient-opacity:.12}
+.app-shell.canvas-surface[data-ambient-intensity=low] .ambient-viewport{--ambient-opacity:.065}
+.app-shell.canvas-surface[data-ambient-intensity=high] .ambient-viewport{--ambient-opacity:.17}
+
+/* Let copy yield to the header and action footer inside manually sized cards. */
+.canvas-surface .react-flow__node-thought .thought-node .thought-copy{flex:1 1 0!important;min-height:0!important;overflow:auto!important;scrollbar-width:thin;max-height:100%!important}
+.canvas-surface .react-flow__node-thought .thought-node footer{flex:0 0 auto;min-height:38px;margin-top:0;padding:4px 26px 8px}
+.canvas-surface .react-flow__node-thought .thought-node .node-top{flex-shrink:1;min-height:0;overflow:hidden}
+
+.canvas-surface .thought-node.semantic-compact-full .thought-copy{overflow:hidden!important;padding-top:0!important;padding-bottom:4px!important}
+.canvas-surface .thought-node.semantic-compact-full .semantic-body{display:block;-webkit-line-clamp:unset;overflow:hidden;line-height:1.4!important}
+.canvas-surface .thought-node.semantic-compact-full .semantic-body p{margin:0;line-height:1.4!important}
+
+/* Peripheral gradients are soft without animated filters; only transform/opacity move. */
+.app-shell.canvas-surface .ambient-viewport{--ambient-opacity:.36}
+.app-shell.canvas-surface[data-ambient-intensity=low] .ambient-viewport{--ambient-opacity:.2}
+.app-shell.canvas-surface[data-ambient-intensity=high] .ambient-viewport{--ambient-opacity:.48}
+.canvas-surface .ambient-cloud{filter:none!important;border-radius:0;width:clamp(800px,80vw,1500px);height:clamp(750px,110vh,1400px)}
+.canvas-surface .ambient-cloud.cyan{left:-40%;bottom:-30%;background:radial-gradient(ellipse at 55% 50%,#00bfe8 0%,#08749670 30%,transparent 68%)}
+.canvas-surface .ambient-cloud.violet{left:12%;top:-80%;background:radial-gradient(ellipse at 50% 55%,#394dca 0%,#383a7b50 35%,transparent 68%)}
+.canvas-surface .ambient-cloud.red{right:-44%;top:-20%;background:radial-gradient(ellipse at 45% 50%,#963eff 0%,#52227d70 30%,transparent 67%)}
+.canvas-surface .ambient-cloud.orange{right:-36%;bottom:-73%;background:radial-gradient(ellipse at 45% 45%,#e96c28 0%,#8e294370 28%,transparent 64%)}
+.canvas-surface .ambient-viewport::after{background:radial-gradient(ellipse at 53% 48%,#040912e8 0%,#050b1650 40%,transparent 75%)}
+.canvas-surface .thought-node .react-flow__resize-control.handle{max-width:20px!important;max-height:20px!important}
+
+.canvas-surface .ambient-viewport{transition:opacity 1400ms ease}
+@media(prefers-reduced-motion:reduce){.canvas-surface .ambient-viewport{transition:none}}
+/* Keep the already painted scene stable through pan/zoom. No whole-tree style flip. */
+.canvas-surface .react-flow__viewport{will-change:transform}
+.canvas-surface .react-flow__node-thought{contain:layout style}
+
+.canvas-surface .react-flow__edge.hover-context .cable-color-glow{opacity:.7}
+.canvas-surface .react-flow__edge.hover-context .cable-color-body{filter:brightness(1.12)}
+
+/* Automatic adaptation may pause secondary motion, never switch scene graphics. */
+html[data-adaptive-stage="1"] .cable-hover-direction,html[data-adaptive-stage="2"] .cable-hover-direction,html[data-adaptive-stage="3"] .cable-hover-direction{animation:none!important}

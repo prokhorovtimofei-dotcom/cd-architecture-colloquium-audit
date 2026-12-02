@@ -1,0 +1,37 @@
+/* Stable container hierarchy and screen-sized connection ports. */
+.canvas-surface .class-node .class-handle{padding:24px 30px!important;min-height:120px!important;align-items:center}
+.canvas-surface .class-node .class-handle textarea{font-size:clamp(18px,calc(34px / var(--canvas-zoom,1)),120px)!important;font-weight:800!important;color:#eef6ff!important;line-height:1.16!important;opacity:1!important;max-height:none!important;min-height:1.3em;resize:none;text-shadow:none!important}
+.canvas-surface .class-node .overview-label{display:none!important}
+.canvas-surface .class-node .class-handle{opacity:1!important;visibility:visible!important;transform:none!important}
+.canvas-surface .class-node .class-add{top:155px!important}
+.canvas-surface .class-node{box-shadow:0 0 20px color-mix(in srgb,var(--class-accent) 26%,transparent)!important}
+.canvas-surface .class-node::after{content:'';position:absolute;inset:0;border-radius:inherit;border:4px solid var(--class-accent);opacity:.14;pointer-events:none;box-shadow:0 0 18px var(--class-accent)}
+/* Camera density may hide secondary copy, never switch the class material. */
+.canvas-surface .class-node .class-description[data-detail-visible="false"]{visibility:hidden;pointer-events:none}
+.canvas-surface .class-lod-near.is-selected::after{animation:class-breathe 12s ease-in-out infinite}
+@keyframes class-breathe{50%{opacity:.32}}
+html[data-canvas-interacting=true] .class-node::after,html[data-canvas-interacting=true] .cable-hover-direction{animation:none!important}
+.canvas-surface .thought-node .react-flow__handle.source{width:calc(22px / var(--canvas-zoom,1))!important;height:calc(22px / var(--canvas-zoom,1))!important;min-width:0!important;min-height:0!important;max-width:none!important;max-height:none!important;border:0!important;background:transparent!important;box-shadow:none!important;opacity:0!important}
+.canvas-surface .thought-node .react-flow__handle.source:hover,.canvas-surface .thought-node .react-flow__handle.connecting{opacity:.9!important}
+.canvas-surface .thought-node .react-flow__handle.source:after{inset:32%!important;background:var(--thought-accent)!important;box-shadow:0 0 4px var(--thought-accent);border:0!important}
+.canvas-surface .thought-node .react-flow__handle.target{opacity:0!important;pointer-events:none!important}
+.canvas-surface .thought-node .react-flow__handle-left{left:0!important;top:50%!important;transform:translate(-50%,-50%)!important}
+.canvas-surface .thought-node .react-flow__handle-right{right:0!important;top:50%!important;transform:translate(50%,-50%)!important}
+.canvas-surface .thought-node .react-flow__handle-top{top:0!important;left:50%!important;transform:translate(-50%,-50%)!important}
+.canvas-surface .thought-node .react-flow__handle-bottom{bottom:0!important;left:50%!important;transform:translate(-50%,50%)!important}
+.canvas-surface .thought-node:has(.react-flow__handle.valid){outline:2px solid var(--thought-accent);outline-offset:3px}
+.canvas-surface .thought-node .react-flow__handle.connecting:not(.valid):after{background:#d58291!important}
+.active-connection{fill:none;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}.active-hose-glow{filter:blur(5px);opacity:.45}.active-hose-motion{stroke-dasharray:.035 .965;animation:active-hose-travel .56s linear infinite;opacity:.75}@keyframes active-hose-travel{to{stroke-dashoffset:-1}}
+.canvas-surface .semantic-compact-full .thought-copy{display:block!important;opacity:1!important;filter:none!important;overflow:hidden!important}
+.canvas-surface .semantic-compact-full .full-explanation{display:none!important}.canvas-surface .semantic-compact-full .simplified-explanation{display:-webkit-box!important;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;opacity:1!important}
+.canvas-surface .thought-node .thought-copy,.canvas-surface .thought-node .thought-copy p{font-size:clamp(8px,calc(17px / var(--canvas-zoom,1)),32px)!important;line-height:1.4!important;filter:none!important}
+.canvas-surface .thought-node .node-top h3{font-size:clamp(12px,calc(24px / var(--canvas-zoom,1)),46px)!important;line-height:1.2!important}
+.canvas-surface .light-card strong{font-size:clamp(36px,calc(17px / var(--canvas-zoom,1)),76px)!important}
+.canvas-surface .thought-node .thought-copy{animation:none}.canvas-surface .semantic-full .thought-copy{overflow:auto!important;min-height:0}
+.relation-confirm-backdrop{position:fixed;inset:0;z-index:150;display:grid;place-items:center;background:#02061099;pointer-events:auto}.relation-confirm{width:min(620px,calc(100vw - 32px));max-height:85dvh;overflow:auto;box-sizing:border-box;padding:28px;border:3px solid #729ac6;border-radius:24px;background:linear-gradient(135deg,#142236,#080f1d);box-shadow:0 0 25px #298bc044,0 24px 70px #0009;color:#eef5ff}.relation-confirm h2{font-size:30px;font-weight:800;margin:0 0 22px}.relation-confirm p{font-size:17px;overflow-wrap:anywhere}.relation-options{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-height:38vh;overflow:auto}.relation-options button{display:flex;align-items:center;gap:9px;text-align:left;font-size:16px;font-weight:700;min-height:48px;border:1px solid #415a75;border-radius:12px;background:#111e30;color:#dcecff;padding:10px}.relation-options button[aria-checked=true]{background:#15385b;border:2px solid #33c9ff}.relation-confirm footer{display:flex;justify-content:flex-end;gap:14px;margin-top:24px}.relation-confirm footer button{font-size:17px;font-weight:750;padding:13px;border-radius:12px}
+@media(prefers-reduced-motion:reduce){.class-node::after,.active-hose-motion,.thought-node .thought-copy{animation:none!important}}
+html[data-animations=minimal] .class-node::after,html[data-animations=minimal] .active-hose-motion{animation:none!important}
+
+.canvas-surface .knowledge-model .model-title{font-size:clamp(22px,calc(42px / var(--canvas-zoom,1)),150px)!important;font-weight:800!important}.active-connection stop{transition:stop-color 160ms ease}.active-connection marker path{transition:fill 160ms ease}.canvas-surface .class-node.resizing::after{animation:none!important}
+
+.class-member-count{position:absolute;right:32px;top:165px;font-size:24px;font-weight:700;color:#afc9e4}.class-description{position:absolute;left:30px;right:30px;top:215px;font-size:24px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#bbccdf}.relation-confirm .relation-more{margin-top:12px;border:0;background:transparent;color:#b3d5ff;font-size:16px}.canvas-surface .semantic-full .thought-copy .full-explanation{display:block!important;opacity:1!important}.canvas-surface .thought-node .thought-copy{visibility:visible!important}

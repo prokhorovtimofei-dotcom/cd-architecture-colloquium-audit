@@ -1,6 +1,12 @@
-# Cognitive Decomposer & Symbiosis OS v8.3 — Познание, Универсальный Промпт Разработки, Дерево Профессий («Мы создаём свою математику сами») и Боевая Доработка CD + Time Planner
+# Cognitive Decomposer & Symbiosis OS (`v9.2`) — Полный Слепок Идей, Механик, Исследований и Файловой Архитектуры
 
-> **Версия пакета:** **`v8.3`**
+> **🚀 ГЛАВНЫЙ ВХОД ДЛЯ БУДУЩЕЙ НЕЙРОСЕТИ (`v9.2` — ОТДЕЛЬНАЯ ПАПКА ПОЛНОГО АРХИВА):**
+> Все выведенные глубокие смыслы, психология ручной фиксации (`4` цвета журнала против рекурсии Obsidian), полная Книга Метода Декомпозиции (`15` болей Коллоквиума + формула координат `X, Y, Σ(G)` + `2D-Блоки ∥ Текст`), каталог всех **`48` механик** (`389/389 pytest PASS` + стратегия ПК-приложения по API без лагов на `200+` блоках), **`29` первоисточников**, **`16` конкурентов** и спецификация **двух файловых систем** собраны в отдельной самодостаточной папке:
+> 👉 **[`./v9_cognitive_decomposer_complete_vault/`](./v9_cognitive_decomposer_complete_vault/)** *(начинай чтение с [`./v9_cognitive_decomposer_complete_vault/README.md`](./v9_cognitive_decomposer_complete_vault/README.md), далее по порядку `01` → `08`)*.
+
+---
+
+> **Предыдущие корневые модули репозитория (`v8.3`):**
 > - **Настольная Книга Познания (`MOD-18`, Главы 1–7):** [`18_THE_BOOK_OF_COGNITION_PROMPT_MATH_AND_GREAT_BOOKS.md`](./18_THE_BOOK_OF_COGNITION_PROMPT_MATH_AND_GREAT_BOOKS.md) — семантика языка, математика параметров трансформера, 5 разделяющих промптов, 15 книг и теория «Сущностей с ключами-умениями» (`Capability-Keyed Entities`).
 > - **Книга Универсальной Разработки Любого Продукта (`MOD-21` · Том 2):** [`21_UNIVERSAL_PRODUCT_DEVELOPMENT_BOOK_AND_MASTER_PROMPT.md`](./21_UNIVERSAL_PRODUCT_DEVELOPMENT_BOOK_AND_MASTER_PROMPT.md) — что и как искать (`T0..T3`), как писать ответы с шапкой глав, когда открывается переход к следующей задаче, разделение чатов (`Разработка / Дизайн / Исследование / Аудит / Бизнес`) и Универсальный Мастер-Промпт.
 > - **Дерево Профессий и Тезис Маркетинга (`MOD-22`):** [`22_PROFESSION_TREE_AND_MARKETING_MANIFESTO.md`](./22_PROFESSION_TREE_AND_MARKETING_MANIFESTO.md) — файловая система под каждую профессию и тезис бренда основателя **«Мы создаём свою математику сами»**.
@@ -35,6 +41,7 @@
 | **21** | [`21_UNIVERSAL_PRODUCT_DEVELOPMENT_BOOK_AND_MASTER_PROMPT.md`](./21_UNIVERSAL_PRODUCT_DEVELOPMENT_BOOK_AND_MASTER_PROMPT.md) | **Том 2: Универсальная разработка любого продукта + Мастер-Промпт** | `CANARY_V82_TOM2_UNIVERSAL_PRODUCT_DEV_STANDARD` |
 | **22** | [`22_PROFESSION_TREE_AND_MARKETING_MANIFESTO.md`](./22_PROFESSION_TREE_AND_MARKETING_MANIFESTO.md) | **Дерево Профессий и Маркетинг («Мы создаём свою математику сами»)** | `CANARY_V83_MOD22_PROFESSION_VAULT_OWN_MATH` |
 | **23** | [`23_PRODUCT_COMPLETION_PROOF_AND_SYMBIOSIS_DOSSIER_V83.md`](./23_PRODUCT_COMPLETION_PROOF_AND_SYMBIOSIS_DOSSIER_V83.md) | **Единое Досье Доработки Продукта `CD + TP v8.3` и Дизайн-Хвост** | `CANARY_V83_MOD23_FULL_PRODUCT_DOSSIER` |
+| **24** | [`24_INSTRUMENT_CATALOG_AND_CONTROL_PANEL.md`](./24_INSTRUMENT_CATALOG_AND_CONTROL_PANEL.md) | **Пульт Управления 14 Инструментами Симбиоза `Тим × Нейросеть`** | `CANARY_V83_MOD24_CONTROL_PANEL` |
 
 ---
 

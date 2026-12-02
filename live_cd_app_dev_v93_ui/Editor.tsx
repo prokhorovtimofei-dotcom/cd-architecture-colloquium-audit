@@ -12,7 +12,7 @@ import {ArrowRight,ArrowUp,Layers3,X} from 'lucide-react';
 export function KindSelect({value,onChange,kinds}:{value:string;onChange:(v:string)=>void;kinds:Record<string,string>}){
  const [open,setOpen]=useState(false),[query,setQuery]=useState(''),[all,setAll]=useState(false);
  const entries=Object.entries(kinds).filter(([k,v])=>v.toLowerCase().includes(query.toLowerCase())&&(all||query||['thought','idea','question','task','hypothesis',value].includes(k)));
- return <div className="kind-picker nodrag nopan"><button className="badge" onClick={()=>setOpen(!open)} aria-expanded={open}><KindIcon kind={value} size={20}/>{kinds[value]}⌄</button>{open&&<div className="type-menu"><input aria-label="Найти тип" placeholder="Найти тип…" value={query} onChange={e=>setQuery(e.target.value)}/>{entries.map(([k,v])=><button key={k} onClick={()=>{onChange(k);setOpen(false)}}><KindIcon kind={k} size={20}/>{v}</button>)}{!all&&!query&&<button onClick={()=>setAll(true)}>Все типы</button>}</div>}</div>
+ return <div className="kind-picker nodrag nopan"><button className="badge" onClick={()=>setOpen(!open)} aria-expanded={open}><KindIcon kind={value} size={20}/><span>{kinds[value]}</span><span className="kind-chevron" aria-hidden="true">▾</span></button>{open&&<div className="type-menu"><input aria-label="Найти тип" placeholder="Найти тип…" value={query} onChange={e=>setQuery(e.target.value)}/>{entries.map(([k,v])=><button key={k} onClick={()=>{onChange(k);setOpen(false)}}><KindIcon kind={k} size={20}/>{v}</button>)}{!all&&!query&&<button onClick={()=>setAll(true)}>Все типы</button>}</div>}</div>
 }
 
 export type SaveMode='manual'|'tree'|'meaning'|'coordinator'|'break';

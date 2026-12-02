@@ -30,13 +30,12 @@ function triangleDistance(p:P,vertices:P[]){
 export function cableDirections(points:P[],labelBox?:{x:number;y:number;w:number;h:number},painted?:ReturnType<typeof pathPieces>,faces?:{sourceFace?:string;targetFace?:string}){
  const segments=points.slice(1).map((b,i)=>{const a=points[i],length=Math.hypot(b.x-a.x,b.y-a.y);return {a,b,length}}).filter(s=>s.length>.01);
  const total=segments.reduce((sum,s)=>sum+s.length,0);if(!total)return [];
- const first=segments[0],last=segments.at(-1)!,source=first.a,target=last.b,attachmentScale=Math.min(1,total/90),disk=16.251*attachmentScale;
+ const first=segments[0],last=segments.at(-1)!,source=first.a,target=last.b,attachmentScale=Math.min(1,total/90),sourceDisk=5.5*attachmentScale,targetDisk=2.2*attachmentScale;
  const pointAt=(distance:number)=>cablePointFromEnd(points,painted,distance);
  const sourceClearance=Math.min(CABLE_ARROW.clearance,total*.2);
  let clearance=sourceClearance,point=pointAt(clearance);
- // Arc length alone can hide the tip in a disk after a tight terminal bend.
- // Ordinary free links keep exactly the existing 18px clearance.
- for(let i=0;i<16&&(Math.hypot(target.x-point.x,target.y-point.y)<disk||Math.hypot(source.x-point.x,source.y-point.y)<disk)&&clearance<total*.8;i++){clearance=Math.min(total*.8,clearance+Math.max(.25,Math.min(2,total*.025)));point=pointAt(clearance)}
+ // Bring arrow tip right up to the target card rim (~2px) instead of floating 16px away.
+ for(let i=0;i<16&&(Math.hypot(target.x-point.x,target.y-point.y)<targetDisk||Math.hypot(source.x-point.x,source.y-point.y)<sourceDisk)&&clearance<total*.8;i++){clearance=Math.min(total*.8,clearance+Math.max(.25,Math.min(2,total*.025)));point=pointAt(clearance)}
  let maxScale=Math.min(CABLE_ARROW.maxScale,Math.max(0,(total-clearance-sourceClearance)/CABLE_ARROW.length));
  // A routed cable can run along a card boundary before leaving it. Its first
  // tangent is then not the attachment face normal; use the physical port.
@@ -54,7 +53,7 @@ export function cableDirections(points:P[],labelBox?:{x:number;y:number;w:number
   const sourceProjection=offset.x*sourceDirection.x+offset.y*sourceDirection.y,sourceRoom=(point.x-source.x)*sourceDirection.x+(point.y-source.y)*sourceDirection.y;
   if(total<90&&sourceDirection.x*targetDirection.x+sourceDirection.y*targetDirection.y>.95&&sourceProjection<0&&sourceRoom>=0)maxScale=Math.min(maxScale,sourceRoom/-sourceProjection);
  }
- const collides=(scale:number)=>{const triangle=offsets.map(offset=>({x:point.x+offset.x*scale,y:point.y+offset.y*scale}));return triangleDistance(source,triangle)<disk||triangleDistance(target,triangle)<disk};
+ const collides=(scale:number)=>{const triangle=offsets.map(offset=>({x:point.x+offset.x*scale,y:point.y+offset.y*scale}));return triangleDistance(source,triangle)<sourceDisk||triangleDistance(target,triangle)<targetDisk};
  if(maxScale>0&&collides(maxScale)){let low=0,high=maxScale;for(let i=0;i<16;i++){const mid=(low+high)/2;if(collides(mid))high=mid;else low=mid}maxScale=low}
  const end={...point,fraction:Math.max(0,1-clearance/total),maxScale,attachmentScale,shaftScale:Math.min(1,total/44),clearance,total,source,target,sourceDirection,targetDirection,kind:'end'};
  return [end];

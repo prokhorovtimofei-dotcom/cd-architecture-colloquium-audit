@@ -1,0 +1,374 @@
+{
+  "graph_id": "RAW-06",
+  "title": "Отпугивающая развилка из 3 вариантов на первом клике",
+  "raw_input": "Это желание записать мысль - основная цель. Дальше этап выбора - как развилка из которой пока не ясно что такое эти 3 враинта. следоватльно отпигивающий эффетк - потеря интреса к запипси. Предложить в первый вариант создать только мысль - это мехника для первого контака с продуктом. идея показывать интерфейс по слойно. каждый слой - неовое действие иили функция когда пользовалье может ее потрогать полс е этого следущий шаг занкомста",
+  "include_libraries": false,
+  "profile": "problem_solving",
+  "token_metrics": {
+    "prompt_version": "2026-12-21.v5.2",
+    "profile": "problem_solving",
+    "primary_model": "vps:sonnet",
+    "max_escalations": 1,
+    "calls_count": 1,
+    "escalated_to_deep": false,
+    "prompt_tokens": 5389,
+    "completion_tokens": 2841,
+    "total_tokens": 8230,
+    "tokens_per_block": 1028.8,
+    "total_latency_ms": 19330.0,
+    "pii_masked_counts": {
+      "phones": 0,
+      "emails": 0,
+      "handles": 0,
+      "names": 0
+    },
+    "calls": [
+      {
+        "provider": "vps_claude",
+        "model": "claude-sonnet-5-5",
+        "requested_model": "vps:sonnet",
+        "prompt_tokens": 5389,
+        "completion_tokens": 2841,
+        "total_tokens": 8230,
+        "latency_ms": 19330.0,
+        "first_token_ms": 18693.4,
+        "cost_usd": 0.1460105,
+        "vps_cli_usage": {
+          "input_tokens": 2,
+          "output_tokens": 2841,
+          "cache_read_tokens": 13565,
+          "cache_creation_tokens": 29060,
+          "cli_duration_ms": 16732
+        },
+        "stage": "fast_primary"
+      }
+    ],
+    "validator_passed": true,
+    "validator_errors": [],
+    "empty_steps_count": 0,
+    "path_length_to_answer": 8
+  },
+  "payload": {
+    "profile": "problem_solving",
+    "main_question": "Как не потерять интерес пользователя на первом клике из-за непонятной развилки из 3 вариантов?",
+    "route_questions": [
+      "В чём сбой первого клика?",
+      "Что неизвестно про 3 варианта?",
+      "А если дело не в числе вариантов?",
+      "Каковы варианты и их цена?",
+      "Что выбираешь ты?",
+      "Чем проверим и какой шаг?"
+    ],
+    "pillars": [
+      {
+        "id": "P1",
+        "title": "Боль первого клика",
+        "main_question": "Как сохранить желание записать мысль на этапе выбора?",
+        "status_label": "ждёт решения"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "S1",
+        "step_index": 1,
+        "pillar_id": "P1",
+        "question": "Что гасит желание записать мысль?",
+        "question_kind": "инициализация",
+        "about_block": null,
+        "answer_title": "Непонятная развилка гасит желание записи",
+        "thought": "Человек хочет записать мысль, но на этапе выбора упирается в развилку из трёх непонятных вариантов и теряет интерес к записи.",
+        "kind": "fact",
+        "problem_role": "problem",
+        "connector": "о_чём_говорим",
+        "anchors_new": [
+          {
+            "id": "К1",
+            "kind": "ограничение",
+            "text": "3 непонятных варианта"
+          }
+        ],
+        "step_output": {
+          "defined": [
+            "К1"
+          ],
+          "undefined": [
+            "смысл вариантов"
+          ]
+        },
+        "source_quotes": [
+          "отпигивающий эффетк",
+          "потеря интреса к запипси"
+        ]
+      },
+      {
+        "id": "S2",
+        "step_index": 2,
+        "pillar_id": "P1",
+        "question": "Что остаётся неизвестным про эти три варианта?",
+        "question_kind": "но_не_хватает",
+        "about_block": "S1",
+        "answer_title": "Неясно, что значат три варианта",
+        "thought": "Но пока не ясно, что именно такое эти 3 варианта и понимает ли пользователь их различие в момент первого контакта.",
+        "kind": "question",
+        "problem_role": "unknown_questions",
+        "connector": "но",
+        "anchors_new": [
+          {
+            "id": "К2",
+            "kind": "вопрос",
+            "text": "смысл 3 вариантов"
+          }
+        ],
+        "anchors_taken": [
+          "К1"
+        ],
+        "transition": {
+          "got": "сбой К1",
+          "missing": "смысл вариантов",
+          "take": "вопрос о понятности",
+          "therefore": "выделена неизвестная К2"
+        },
+        "takes_from_previous_output": "undefined",
+        "source_quotes": [
+          "не ясно что такое эти 3 враинта"
+        ]
+      },
+      {
+        "id": "S3",
+        "step_index": 3,
+        "pillar_id": "P1",
+        "question": "А если причина не в числе вариантов, а в самом интерфейсе?",
+        "question_kind": "что_дальше",
+        "about_block": "S2",
+        "answer_title": "Другая сторона: интерфейс показан весь сразу",
+        "thought": "Возможно, отталкивает не число вариантов, а то, что весь интерфейс показан сразу, без шанса потрогать каждое действие по очереди.",
+        "kind": "assumption",
+        "problem_role": "other_side",
+        "connector": "делаем",
+        "anchors_new": [
+          {
+            "id": "К3",
+            "kind": "факт",
+            "text": "интерфейс показан сразу"
+          }
+        ],
+        "anchors_taken": [
+          "К1",
+          "К2"
+        ],
+        "transition": {
+          "got": "неизвестная К2",
+          "missing": "взгляд на подачу",
+          "take": "проверка подачи интерфейса",
+          "therefore": "учтена другая сторона К3"
+        },
+        "step_output": {
+          "defined": [
+            "К1",
+            "К2",
+            "К3"
+          ],
+          "undefined": [
+            "варианты входа"
+          ]
+        },
+        "takes_from_previous_output": "undefined",
+        "source_quotes": [
+          "показывать интерфейс по слойно"
+        ]
+      },
+      {
+        "id": "S4",
+        "step_index": 4,
+        "pillar_id": "P1",
+        "question": "Каков первый вариант и его цена?",
+        "question_kind": "что_дальше",
+        "about_block": "S3",
+        "answer_title": "Вариант 1: в первом контакте только мысль",
+        "thought": "В первом варианте оставить пользователю только создание мысли как простую механику первого контакта с продуктом, без остальных вариантов.",
+        "kind": "step",
+        "problem_role": "option",
+        "option_cost": "Цена: остальные возможности скрыты и открываются позже",
+        "connector": "развилка",
+        "siblings_relation": "tension",
+        "anchors_new": [
+          {
+            "id": "К4",
+            "kind": "решение",
+            "text": "только мысль"
+          }
+        ],
+        "anchors_taken": [
+          "К1"
+        ],
+        "transition": {
+          "got": "сбой К1",
+          "missing": "альтернатива",
+          "take": "вход через одну мысль",
+          "therefore": "вариант К4"
+        },
+        "takes_from_previous_output": "undefined",
+        "source_quotes": [
+          "создать только мысль",
+          "мехника для первого контака"
+        ]
+      },
+      {
+        "id": "S5",
+        "step_index": 5,
+        "pillar_id": "P1",
+        "question": "Каков второй вариант и его цена?",
+        "question_kind": "что_дальше",
+        "about_block": "S3",
+        "answer_title": "Вариант 2: интерфейс по слоям",
+        "thought": "Показывать интерфейс послойно: каждый слой открывает новое действие или функцию, которую пользователь может потрогать, и только затем идёт следующий шаг знакомства.",
+        "kind": "step",
+        "problem_role": "option",
+        "option_cost": "Цена: нужно продумать порядок слоёв и момент открытия каждого",
+        "connector": "развилка",
+        "siblings_relation": "tension",
+        "anchors_new": [
+          {
+            "id": "К5",
+            "kind": "решение",
+            "text": "послойное открытие"
+          }
+        ],
+        "anchors_taken": [
+          "К1",
+          "К3"
+        ],
+        "transition": {
+          "got": "сбой К1 и подача К3",
+          "missing": "порядок знакомства",
+          "take": "слои с действием в каждом",
+          "therefore": "вариант К5"
+        },
+        "takes_from_previous_output": "undefined",
+        "source_quotes": [
+          "каждый слой - неовое действие",
+          "следущий шаг занкомста"
+        ]
+      },
+      {
+        "id": "S6",
+        "step_index": 6,
+        "pillar_id": "P1",
+        "question": "Какой из двух вариантов выбираешь ты?",
+        "question_kind": "что_дальше",
+        "about_block": "S3",
+        "answer_title": "Ячейка решения автора: выбор между К4 и К5",
+        "thought": "Сравни вход только через мысль К4 и послойное открытие интерфейса К5 по их цене и впиши своё решение.",
+        "kind": "question",
+        "problem_role": "decision_slot",
+        "is_decision_gate": true,
+        "connector": "собираем_ветки",
+        "anchors_taken": [
+          "К4",
+          "К5"
+        ],
+        "transition": {
+          "got": "варианты К4 и К5",
+          "missing": "решение автора",
+          "take": "открытый слот",
+          "therefore": "ждёт решения человека"
+        },
+        "step_output": {
+          "defined": [
+            "К1",
+            "К2",
+            "К3",
+            "К4"
+          ],
+          "undefined": [
+            "выбор автора"
+          ]
+        },
+        "takes_from_previous_output": "undefined",
+        "source_quotes": [
+          "Это желание записать мысль"
+        ]
+      },
+      {
+        "id": "S7",
+        "step_index": 7,
+        "pillar_id": "P1",
+        "question": "Чем измерим, что интерес к записи не теряется?",
+        "question_kind": "что_дальше",
+        "about_block": "S6",
+        "answer_title": "Проверка: пользователь доходит до записи",
+        "thought": "Боль снята, если новый пользователь на первом контакте доходит до сохранения первой мысли без отказа на этапе выбора.",
+        "kind": "check",
+        "problem_role": "verification",
+        "connector": "делаем",
+        "anchors_new": [
+          {
+            "id": "К6",
+            "kind": "факт",
+            "text": "доходит до записи"
+          }
+        ],
+        "anchors_taken": [
+          "К1"
+        ],
+        "transition": {
+          "got": "слот выбора",
+          "missing": "критерий успеха",
+          "take": "доля дошедших до записи",
+          "therefore": "критерий К6"
+        },
+        "takes_from_previous_output": "defined",
+        "source_quotes": [
+          "потеря интреса к запипси"
+        ]
+      },
+      {
+        "id": "S8",
+        "step_index": 8,
+        "pillar_id": "P1",
+        "question": "Какой ближайший шаг отправляем в TIME PLANNER?",
+        "question_kind": "что_дальше",
+        "about_block": "S7",
+        "answer_title": "Шаг: собрать тест первого контакта",
+        "thought": "Собрать прототип первого контакта по выбранному варианту и проверить по критерию К6, сколько новых пользователей доходит до первой записи.",
+        "kind": "step",
+        "problem_role": "next_step",
+        "connector": "следовательно_получаем",
+        "anchors_new": [
+          {
+            "id": "К7",
+            "kind": "решение",
+            "text": "прототип и замер"
+          }
+        ],
+        "anchors_taken": [
+          "К6"
+        ],
+        "transition": {
+          "got": "критерий К6",
+          "missing": "",
+          "take": "задача на прототип",
+          "therefore": "шаг К7 готов"
+        },
+        "step_output": {
+          "defined": [
+            "К1",
+            "К2",
+            "К3",
+            "К4",
+            "К5",
+            "К6",
+            "К7"
+          ],
+          "undefined": [
+            "выбор автора"
+          ]
+        },
+        "takes_from_previous_output": "defined",
+        "source_quotes": [
+          "следущий шаг занкомста"
+        ]
+      }
+    ]
+  }
+}

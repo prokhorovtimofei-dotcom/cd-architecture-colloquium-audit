@@ -1,0 +1,501 @@
+{
+  "graph_id": "RAW-08",
+  "title": "Лишние надписи мало данных и лень ручной раскладки",
+  "raw_input": "Продумать надпип мал данных свеерху - пока нет в них смылса можно убрать. текст локально 0 токено тоже убрать снизу блоки ентер в блоки - как обучнеи можно оставить. Нужна оптмзация распложения блоков - это боль мне и пользоватлю лень саому располагать блоки они должны быть подклчюны к нейроести и ползунок будет сврху показыающи коннект нейрости легеой с контеокстом",
+  "include_libraries": false,
+  "token_metrics": {
+    "prompt_version": "2026-12-20.v4.2",
+    "max_escalations": 1,
+    "calls_count": 2,
+    "escalated_to_deep": true,
+    "prompt_tokens": 27707,
+    "completion_tokens": 9996,
+    "total_tokens": 37703,
+    "tokens_per_block": 7540.6,
+    "total_latency_ms": 65593.3,
+    "calls": [
+      {
+        "model": "gpt-5.6-luna",
+        "prompt_tokens": 4135,
+        "completion_tokens": 4996,
+        "total_tokens": 9131,
+        "latency_ms": 36336.7,
+        "stage": "fast_primary"
+      },
+      {
+        "model": "openai/gpt-5.6-luna-pro",
+        "prompt_tokens": 23572,
+        "completion_tokens": 5000,
+        "total_tokens": 28572,
+        "latency_ms": 29256.6,
+        "stage": "surgical_node_patch_1",
+        "patched_node_ids": [
+          "S5",
+          "S4"
+        ]
+      }
+    ],
+    "validator_passed": false,
+    "validator_errors": [
+      "[Проверка 11] К концу столпа P1 остались незакрытые неопределённые сущности: ['момент появления обучающей подсказки']."
+    ],
+    "empty_steps_count": 0,
+    "path_length_to_answer": 4
+  },
+  "payload": {
+    "main_question": "Какие надписи убрать и как автоматизировать раскладку блоков?",
+    "route_questions": [
+      "Какие элементы интерфейса не несут пользы при отсутствии данных?",
+      "Как подключить нейросетевую раскладку и показать её связь с контекстом?"
+    ],
+    "pillars": [
+      {
+        "id": "P1",
+        "title": "Очистка лишних надписей",
+        "main_question": "Какие надписи следует скрывать при отсутствии полезных данных?",
+        "status_label": "проверено",
+        "doc_section": "sec-1"
+      },
+      {
+        "id": "P2",
+        "title": "Автоматическая раскладка блоков",
+        "main_question": "Как уменьшить ручную работу с расположением блоков?",
+        "status_label": "проверено",
+        "doc_section": "sec-2"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "S1",
+        "step_index": 1,
+        "pillar_id": "P1",
+        "question": "Какую проблему интерфейса нужно решить в первую очередь?",
+        "question_kind": "инициализация",
+        "about_block": null,
+        "answer_title": "Сформулирован общий запрос",
+        "thought": "Исходный запрос объединяет две задачи: убрать надписи, которые не помогают при отсутствии данных, и сократить ручную раскладку блоков через нейросетевую автоматизацию.",
+        "kind": "goal",
+        "anchors_new": [
+          {
+            "id": "К1",
+            "kind": "факт",
+            "text": "лишние служебные надписи",
+            "gun_until_step": null,
+            "scope_assumption_id": null
+          },
+          {
+            "id": "К2",
+            "kind": "факт",
+            "text": "нейросетевая раскладка",
+            "gun_until_step": null,
+            "scope_assumption_id": null
+          }
+        ],
+        "anchors_taken": [],
+        "connector": "о_чём_говорим",
+        "transition": null,
+        "step_output": {
+          "defined": [
+            "К1",
+            "К2"
+          ],
+          "moving_params": [],
+          "moving_entities": [
+            "надписи интерфейса",
+            "блоки холста"
+          ],
+          "undefined": [
+            "правила скрытия надписей",
+            "механика автоматической раскладки"
+          ],
+          "ideas": [
+            "убрать лишние элементы",
+            "подключить нейросеть"
+          ]
+        },
+        "takes_from_previous_output": null,
+        "gun_fired": [],
+        "siblings_relation": null,
+        "fork_basis": "",
+        "choice_criterion": "",
+        "domain_guard": null,
+        "loop_contract": null,
+        "is_known_brick": false,
+        "brick_ref": "",
+        "is_assumption_scope_close": false,
+        "closes_assumption_id": null,
+        "is_decision_gate": false,
+        "facets": [],
+        "source_quotes": [
+          "Продумать надпип мал данных свеерху - пока нет в них смылса можно убрать.",
+          "Нужна оптмизация распложения блоков"
+        ],
+        "top2_candidates": [
+          {
+            "question_kind": "инициализация",
+            "about_block": null,
+            "prob": 0.97,
+            "why_not_other": "Текст задаёт общий продуктовый запрос без предыдущего блока."
+          },
+          {
+            "question_kind": "что_дальше",
+            "about_block": null,
+            "prob": 0.03,
+            "why_not_other": "Для продолжения ещё не определена исходная проблема."
+          }
+        ],
+        "confidence": 0.97,
+        "doc_section": "sec-1"
+      },
+      {
+        "id": "S2",
+        "step_index": 2,
+        "pillar_id": "P1",
+        "question": "Какие надписи можно убрать, когда они не добавляют смысла?",
+        "question_kind": "что_дальше",
+        "about_block": "S1",
+        "answer_title": "Скрытие бесполезных подсказок",
+        "thought": "Надпись о малом количестве данных можно скрывать, пока она не помогает принять решение. Локальный показатель с нулевым количеством токенов тоже следует убрать, а упоминание переноса текста в блоки сохранить как обучающий ориентир.",
+        "kind": "rule",
+        "anchors_new": [
+          {
+            "id": "К3",
+            "kind": "решение",
+            "text": "скрывать надпись без смысла",
+            "gun_until_step": null,
+            "scope_assumption_id": null
+          },
+          {
+            "id": "К4",
+            "kind": "ограничение",
+            "text": "нулевой локальный токен скрывается",
+            "gun_until_step": null,
+            "scope_assumption_id": null
+          }
+        ],
+        "anchors_taken": [
+          "К1"
+        ],
+        "connector": "делаем",
+        "transition": {
+          "got": "Определены два типа лишних надписей.",
+          "missing": "Не описано, как показывать полезные подсказки.",
+          "take": "Используем смысловую ценность и наличие данных как условия.",
+          "therefore": "Интерфейс не показывает пустые или бесполезные сообщения."
+        },
+        "step_output": {
+          "defined": [
+            "К3",
+            "К4"
+          ],
+          "moving_params": [
+            "наличие данных",
+            "полезность сообщения"
+          ],
+          "moving_entities": [
+            "надпись о малом количестве данных",
+            "локальный показатель токенов"
+          ],
+          "undefined": [
+            "момент появления обучающей подсказки"
+          ],
+          "ideas": [
+            "сохранять обучающие указания отдельно"
+          ]
+        },
+        "takes_from_previous_output": "defined",
+        "gun_fired": [],
+        "siblings_relation": null,
+        "fork_basis": "",
+        "choice_criterion": "",
+        "domain_guard": null,
+        "loop_contract": null,
+        "is_known_brick": false,
+        "brick_ref": "",
+        "is_assumption_scope_close": false,
+        "closes_assumption_id": null,
+        "is_decision_gate": false,
+        "facets": [],
+        "source_quotes": [
+          "пока нет в них смылса можно убрать.",
+          "текст локально 0 токено тоже убрать снизу блоки ентер в блоки - как обучнеи можно оставить."
+        ],
+        "top2_candidates": [
+          {
+            "question_kind": "что_дальше",
+            "about_block": "S1",
+            "prob": 0.91,
+            "why_not_other": "Блок уточняет первый из двух обозначенных продуктовых запросов."
+          },
+          {
+            "question_kind": "почему_так",
+            "about_block": "S1",
+            "prob": 0.09,
+            "why_not_other": "Здесь сформулировано правило поведения, а не его обоснование."
+          }
+        ],
+        "confidence": 0.94,
+        "doc_section": "sec-1"
+      },
+      {
+        "id": "S3",
+        "step_index": 3,
+        "pillar_id": "P2",
+        "question": "Как уменьшить ручную работу пользователя при размещении блоков?",
+        "question_kind": "что_дальше",
+        "about_block": "S2",
+        "answer_title": "Автоматическое размещение блоков",
+        "thought": "Ручная раскладка названа отдельной болью пользователя, поэтому блоки следует размещать автоматически по их связям и содержанию. Пользователь должен получать готовую схему, а не тратить время на постоянное перемещение элементов.",
+        "kind": "step",
+        "anchors_new": [
+          {
+            "id": "К5",
+            "kind": "решение",
+            "text": "автоматически размещать блоки",
+            "gun_until_step": null,
+            "scope_assumption_id": null
+          },
+          {
+            "id": "К6",
+            "kind": "определение",
+            "text": "раскладка учитывает связи",
+            "gun_until_step": null,
+            "scope_assumption_id": null
+          }
+        ],
+        "anchors_taken": [
+          "К2",
+          "К3"
+        ],
+        "connector": "поэтому_применяем",
+        "transition": {
+          "got": "Уточнено, что главная боль связана с ручным перемещением блоков.",
+          "missing": "Не определён источник оценки связей между блоками.",
+          "take": "Передаём размещение нейросетевому механизму.",
+          "therefore": "Раскладка должна строиться автоматически по структуре холста."
+        },
+        "step_output": {
+          "defined": [
+            "К5",
+            "К6"
+          ],
+          "moving_params": [
+            "позиции блоков",
+            "связи между блоками"
+          ],
+          "moving_entities": [
+            "пользователь",
+            "нейросетевой механизм"
+          ],
+          "undefined": [
+            "точный алгоритм оценки связей"
+          ],
+          "ideas": [
+            "не требовать ручной раскладки по умолчанию"
+          ]
+        },
+        "takes_from_previous_output": "defined",
+        "gun_fired": [],
+        "siblings_relation": null,
+        "fork_basis": "",
+        "choice_criterion": "",
+        "domain_guard": null,
+        "loop_contract": null,
+        "is_known_brick": false,
+        "brick_ref": "",
+        "is_assumption_scope_close": false,
+        "closes_assumption_id": null,
+        "is_decision_gate": false,
+        "facets": [],
+        "source_quotes": [
+          "это боль мне и пользоватлю лень саому располагать блоки"
+        ],
+        "top2_candidates": [
+          {
+            "question_kind": "что_дальше",
+            "about_block": "S2",
+            "prob": 0.87,
+            "why_not_other": "После правил очистки раскрывается вторая задача исходного запроса."
+          },
+          {
+            "question_kind": "почему_так",
+            "about_block": "S2",
+            "prob": 0.13,
+            "why_not_other": "Причина упомянута, но блок прежде всего предлагает следующий механизм."
+          }
+        ],
+        "confidence": 0.9,
+        "doc_section": "sec-2"
+      },
+      {
+        "id": "S4",
+        "step_index": 4,
+        "pillar_id": "P2",
+        "question": "Что должен показывать верхний ползунок связи нейросети с контекстом?",
+        "question_kind": "что_это",
+        "about_block": "S3",
+        "answer_title": "Индикатор связи с контекстом",
+        "thought": "Верхний ползунок должен визуально показывать, насколько нейросетевой механизм опирается на текущий контекст при раскладке блоков. Такой индикатор делает автоматическое действие системы понятнее и позволяет пользователю наблюдать связь раскладки с контекстом.",
+        "kind": "fact",
+        "anchors_new": [
+          {
+            "id": "К7",
+            "kind": "определение",
+            "text": "ползунок показывает связь",
+            "gun_until_step": null,
+            "scope_assumption_id": null
+          }
+        ],
+        "anchors_taken": [
+          "К5",
+          "К6"
+        ],
+        "connector": "потому_что",
+        "transition": {
+          "got": "Автоматическая раскладка связана с анализом содержания блоков.",
+          "missing": "Не было видимого элемента, показывающего связь раскладки с контекстом.",
+          "take": "Показываем эту связь верхним ползунком.",
+          "therefore": "Пользователь видит, насколько раскладка учитывает контекст."
+        },
+        "step_output": {
+          "defined": [
+            "К7"
+          ],
+          "moving_params": [
+            "степень связи с контекстом"
+          ],
+          "moving_entities": [
+            "ползунок",
+            "контекст холста"
+          ],
+          "undefined": [
+            "точная шкала ползунка"
+          ],
+          "ideas": [
+            "разместить индикатор сверху"
+          ]
+        },
+        "takes_from_previous_output": "moving_params",
+        "gun_fired": [],
+        "siblings_relation": null,
+        "fork_basis": "",
+        "choice_criterion": "",
+        "domain_guard": null,
+        "loop_contract": null,
+        "is_known_brick": false,
+        "brick_ref": "",
+        "is_assumption_scope_close": false,
+        "closes_assumption_id": null,
+        "is_decision_gate": false,
+        "facets": [],
+        "source_quotes": [
+          "ползунок будет сврху показыающи коннект нейрости легеой с контеокстом"
+        ],
+        "top2_candidates": [
+          {
+            "question_kind": "что_это",
+            "about_block": "S3",
+            "prob": 0.89,
+            "why_not_other": "Блок раскрывает назначение нового интерфейсного элемента."
+          },
+          {
+            "question_kind": "почему_так",
+            "about_block": "S3",
+            "prob": 0.11,
+            "why_not_other": "Обоснование наблюдаемости вторично относительно описания элемента."
+          }
+        ],
+        "confidence": 0.93,
+        "doc_section": "sec-2"
+      },
+      {
+        "id": "S5",
+        "step_index": 5,
+        "pillar_id": "P2",
+        "question": "Какими критериями проверить итоговое решение?",
+        "question_kind": "что_дальше",
+        "about_block": "S3",
+        "answer_title": "Итоговые критерии интерфейса",
+        "thought": "Итоговое решение согласовано, если служебные надписи без смысла и текст с нулём локальных токенов скрываются, а обучающий текст остаётся. Блоки автоматически размещаются по связям, ползунок показывает связь нейросети с контекстом, а время показа обучающей подсказки остаётся без изменений.",
+        "kind": "result",
+        "anchors_new": [
+          {
+            "id": "К8",
+            "kind": "решение",
+            "text": "согласованные критерии интерфейса",
+            "gun_until_step": null,
+            "scope_assumption_id": null
+          }
+        ],
+        "anchors_taken": [
+          "К3",
+          "К4",
+          "К5",
+          "К6",
+          "К7"
+        ],
+        "connector": "следовательно_получаем",
+        "transition": {
+          "got": "Собраны правила скрытия надписей, автоматического размещения блоков и отображения связи с контекстом.",
+          "missing": "",
+          "take": "Проверяем решение по сохранению обучающего текста и указанным требованиям интерфейса.",
+          "therefore": "Получена целостная постановка интерфейсной оптимизации с сохранением текущего времени показа обучающей подсказки."
+        },
+        "step_output": {
+          "defined": [
+            "К8"
+          ],
+          "moving_params": [
+            "видимость служебных надписей",
+            "степень связи с контекстом",
+            "текущее время показа обучающей подсказки"
+          ],
+          "moving_entities": [
+            "надписи",
+            "блоки",
+            "ползунок",
+            "обучающий текст"
+          ],
+          "undefined": [],
+          "ideas": [
+            "автоматизировать раскладку по связям",
+            "сохранить обучающий текст и его текущий момент показа"
+          ]
+        },
+        "takes_from_previous_output": "ideas",
+        "gun_fired": [],
+        "siblings_relation": null,
+        "fork_basis": "",
+        "choice_criterion": "",
+        "domain_guard": null,
+        "loop_contract": null,
+        "is_known_brick": false,
+        "brick_ref": "",
+        "is_assumption_scope_close": false,
+        "closes_assumption_id": null,
+        "is_decision_gate": false,
+        "facets": [],
+        "source_quotes": [
+          "как обучнеи можно оставить.",
+          "они должны быть подклчюны к нейроести"
+        ],
+        "top2_candidates": [
+          {
+            "question_kind": "что_дальше",
+            "about_block": "S3",
+            "prob": 0.84,
+            "why_not_other": "Финальный блок проверяет согласованность требований, опираясь на узел ствола."
+          },
+          {
+            "question_kind": "почему_так",
+            "about_block": "S3",
+            "prob": 0.16,
+            "why_not_other": "Причины уже раскрыты, поэтому важнее зафиксировать критерии."
+          }
+        ],
+        "confidence": 0.92,
+        "doc_section": "sec-2"
+      }
+    ]
+  }
+}

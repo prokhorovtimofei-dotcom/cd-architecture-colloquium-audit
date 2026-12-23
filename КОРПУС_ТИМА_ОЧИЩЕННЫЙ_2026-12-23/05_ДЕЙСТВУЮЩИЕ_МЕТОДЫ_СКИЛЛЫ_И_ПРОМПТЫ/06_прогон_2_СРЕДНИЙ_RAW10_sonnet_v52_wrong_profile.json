@@ -1,0 +1,273 @@
+{
+  "graph_id": "RAW-10",
+  "title": "Запрет служебных штампов Делаем и пустых блоков Значит",
+  "raw_input": "И не надо применять вот это вот «делаем», поэтому применяем, следовательно, получаем. Это для метода, для расположения блоков и так далее. И применение для большого объяснения. У нас прям будут большие предложения, мысли, и они будут связаны с другими. Я просто уточняю этот момент, чтобы ты точно понимал и зафиксировал. А не просто писать «значит» тоже другими словами. Не надо, они просто мешают, они все сбивают. Значит, это как бы запятая.",
+  "include_libraries": false,
+  "profile": "explanation",
+  "token_metrics": {
+    "prompt_version": "2026-12-21.v5.2",
+    "profile": "explanation",
+    "primary_model": "vps:sonnet",
+    "max_escalations": 1,
+    "calls_count": 1,
+    "escalated_to_deep": false,
+    "prompt_tokens": 5392,
+    "completion_tokens": 1949,
+    "total_tokens": 7341,
+    "tokens_per_block": 1223.5,
+    "total_latency_ms": 15554.5,
+    "pii_masked_counts": {
+      "phones": 0,
+      "emails": 0,
+      "handles": 0,
+      "names": 0
+    },
+    "calls": [
+      {
+        "provider": "vps_claude",
+        "model": "claude-sonnet-5-5",
+        "requested_model": "vps:sonnet",
+        "prompt_tokens": 5392,
+        "completion_tokens": 1949,
+        "total_tokens": 7341,
+        "latency_ms": 15554.5,
+        "first_token_ms": 15050.3,
+        "cost_usd": 0.1371065,
+        "vps_cli_usage": {
+          "input_tokens": 2,
+          "output_tokens": 1949,
+          "cache_read_tokens": 13565,
+          "cache_creation_tokens": 29064,
+          "cli_duration_ms": 13287
+        },
+        "stage": "fast_primary"
+      }
+    ],
+    "validator_passed": true,
+    "validator_errors": [],
+    "empty_steps_count": 0,
+    "path_length_to_answer": 5
+  },
+  "payload": {
+    "profile": "explanation",
+    "main_question": "Как зафиксировать запрет служебных штампов и пустого «значит» в методе блоков и больших объяснений?",
+    "route_questions": [
+      "О чём правило и где оно действует?",
+      "Что именно запрещено?",
+      "Почему эти слова мешают?",
+      "Какой вид должны иметь мысли вместо штампов?",
+      "Что зафиксировать в итоге?"
+    ],
+    "pillars": [
+      {
+        "id": "P1",
+        "title": "Запрет штампов в методе",
+        "main_question": "Какие связки убрать и чем заменить их роль?",
+        "status_label": "проверено"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "S1",
+        "step_index": 1,
+        "pillar_id": "P1",
+        "question": "О чём правило и где оно действует?",
+        "question_kind": "инициализация",
+        "about_block": null,
+        "answer_title": "Правило касается метода и расположения блоков",
+        "thought": "Автор просит зафиксировать правило для метода, расположения блоков и больших объяснений, где мысли длинные и связаны между собой.",
+        "kind": "goal",
+        "connector": "о_чём_говорим",
+        "anchors_new": [
+          {
+            "id": "К1",
+            "kind": "факт",
+            "text": "правило для метода"
+          }
+        ],
+        "step_output": {
+          "defined": [
+            "К1"
+          ],
+          "undefined": [
+            "что запрещено"
+          ]
+        },
+        "source_quotes": [
+          "Это для метода",
+          "для расположения блоков"
+        ]
+      },
+      {
+        "id": "S2",
+        "step_index": 2,
+        "pillar_id": "P1",
+        "question": "Какие слова и связки запрещены?",
+        "question_kind": "что_дальше",
+        "about_block": "S1",
+        "answer_title": "Запрещены штампы-связки и «значит»",
+        "thought": "Нельзя вставлять штампы «делаем», «поэтому применяем», «следовательно, получаем», а также писать «значит» и подменять его другими словами.",
+        "kind": "rule",
+        "connector": "делаем",
+        "anchors_new": [
+          {
+            "id": "К2",
+            "kind": "ограничение",
+            "text": "нет штампов и «значит»"
+          }
+        ],
+        "anchors_taken": [
+          "К1"
+        ],
+        "transition": {
+          "got": "правило К1",
+          "missing": "список запрещённого",
+          "take": "слова из речи автора",
+          "therefore": "запрет К2"
+        },
+        "takes_from_previous_output": "undefined",
+        "source_quotes": [
+          "«делаем», поэтому применяем",
+          "«значит» тоже другими словами"
+        ]
+      },
+      {
+        "id": "S3",
+        "step_index": 3,
+        "pillar_id": "P1",
+        "question": "Почему эти слова мешают?",
+        "question_kind": "почему_так",
+        "about_block": "S2",
+        "answer_title": "Штампы сбивают ход мысли",
+        "thought": "Автор говорит, что такие связки не помогают, а мешают и сбивают, поэтому пустая служебная обвязка только разрушает чтение.",
+        "kind": "fact",
+        "connector": "потому_что",
+        "anchors_taken": [
+          "К2"
+        ],
+        "transition": {
+          "got": "запрет К2",
+          "missing": "причина запрета",
+          "take": "оценка автора",
+          "therefore": "штампы вредят"
+        },
+        "takes_from_previous_output": "undefined",
+        "source_quotes": [
+          "они просто мешают",
+          "они все сбивают"
+        ]
+      },
+      {
+        "id": "S4",
+        "step_index": 4,
+        "pillar_id": "P1",
+        "question": "Каким должен быть текст вместо штампов?",
+        "question_kind": "что_дальше",
+        "about_block": "S2",
+        "answer_title": "Большие предложения, связанные между собой",
+        "thought": "Вместо отдельных служебных слов в объяснении идут большие предложения и мысли, которые сами связаны с соседними мыслями по смыслу.",
+        "kind": "step",
+        "connector": "поэтому_применяем",
+        "anchors_new": [
+          {
+            "id": "К3",
+            "kind": "решение",
+            "text": "большие связные мысли"
+          }
+        ],
+        "anchors_taken": [
+          "К2"
+        ],
+        "transition": {
+          "got": "запрет К2",
+          "missing": "чем заменить штампы",
+          "take": "большие предложения",
+          "therefore": "связь внутри мысли К3"
+        },
+        "step_output": {
+          "defined": [
+            "К1",
+            "К2",
+            "К3"
+          ],
+          "undefined": [
+            "роль слова значит"
+          ]
+        },
+        "takes_from_previous_output": "undefined",
+        "source_quotes": [
+          "большие предложения, мысли",
+          "они будут связаны с другими"
+        ]
+      },
+      {
+        "id": "S5",
+        "step_index": 5,
+        "pillar_id": "P1",
+        "question": "Чем является «значит» по мысли автора?",
+        "question_kind": "что_дальше",
+        "about_block": "S4",
+        "answer_title": "«Значит» равно запятой",
+        "thought": "Слово «значит» по мысли автора выполняет роль обычной запятой, то есть не несёт отдельного смысла и не заслуживает собственного блока.",
+        "kind": "rule",
+        "connector": "следовательно_получаем",
+        "anchors_new": [
+          {
+            "id": "К4",
+            "kind": "определение",
+            "text": "значит = запятая"
+          }
+        ],
+        "anchors_taken": [
+          "К3"
+        ],
+        "transition": {
+          "got": "связные мысли К3",
+          "missing": "статус слова значит",
+          "take": "сравнение с запятой",
+          "therefore": "правило К4"
+        },
+        "takes_from_previous_output": "undefined",
+        "source_quotes": [
+          "Значит, это как бы запятая"
+        ]
+      },
+      {
+        "id": "S6",
+        "step_index": 6,
+        "pillar_id": "P1",
+        "question": "Что фиксируем в итоге?",
+        "question_kind": "что_дальше",
+        "about_block": "S5",
+        "answer_title": "Итог: без штампов и пустых блоков",
+        "thought": "Фиксируем: штампы и «значит» не выносятся в отдельные блоки и не заменяются синонимами, а связь передаётся самой структурой больших мыслей.",
+        "kind": "result",
+        "connector": "собираем_ветки",
+        "anchors_taken": [
+          "К2",
+          "К3",
+          "К4"
+        ],
+        "transition": {
+          "got": "запрет К2 и правило К4",
+          "missing": "общий вывод",
+          "take": "все три якоря",
+          "therefore": "правило зафиксировано"
+        },
+        "step_output": {
+          "defined": [
+            "К1",
+            "К2",
+            "К3",
+            "К4"
+          ],
+          "undefined": []
+        },
+        "takes_from_previous_output": "defined",
+        "source_quotes": [
+          "чтобы ты точно понимал и зафиксировал"
+        ]
+      }
+    ]
+  }
+}
